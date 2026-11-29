@@ -431,3 +431,5 @@ main{max-width:var(--wrap)}
 .lp-hero+.lp-sec{border-top-color:transparent}
 .xgrid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .hero::before{height:520px;bottom:-120px;background:radial-gradient(42% 50% at 28% 55%,rgba(255,53,53,.15),rgba(255,99,51,.04) 55%,transparent 78%)}
+/* The main region is focused programmatically for screen readers; never draw an outline around the whole page. */
+#app:focus,#app:focus-visible{outline:none}
