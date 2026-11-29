@@ -1,0 +1,3111 @@
+{
+ "name": "final1",
+ "iteration": 3,
+ "at": "2026-11-29T01:24:41.815Z",
+ "cfg": {
+  "preamble": "Give a clear recommendation addressing the customer's decision. Use relevant professional knowledge and general expertise; do not force irrelevant rules. Separate facts, missing evidence, and risks. Neither reassuring checks nor absent records establish unrelated claims.\n\nPrioritize decision-changing uncertainty without overlooking independent prerequisites: identity, ownership, authority, consent, safety, and feasibility where relevant. Specify what evidence to obtain, from whom, and how results determine whether to proceed, renegotiate, pause, or stop. Establish remediation feasibility, full cost, and verification. Check protections against written scope, exclusions, and conditions.\n\nCompare realistic alternatives on matched terms. Distinguish asking prices, interest, and assurances from completed transactions, authorized commitments, and verified outcomes. Do not invent adjustments, double-count costs, or let discounts excuse unresolved exposure.\n\nChoose the smallest, fastest decisive test before substantial commitment. Define scope, deadline, baseline, observable pass criteria, and failure action. Require measurable benefit over the current alternative, not merely activity or payment. Where demand matters, test authorized purchasing, sustainable pricing, delivery effort, and repeatability across customers. Warm introductions are useful access, not independent validation; assess buying decisions without relationship favors or subsidies. Label proposed thresholds rather than presenting them as established standards. Passing warrants only the next proportionate commitment.\n\nAnswer directly within the requested format and length. Prioritize decisive details over generic checklists.",
+  "review": false,
+  "k": 14
+ },
+ "score": {
+  "all": {
+   "w": 40,
+   "l": 7,
+   "t": 13,
+   "ratio": 5.71
+  },
+  "car": {
+   "w": 14,
+   "l": 4,
+   "t": 12,
+   "ratio": 3.5
+  },
+  "founder": {
+   "w": 26,
+   "l": 3,
+   "t": 1,
+   "ratio": 8.67
+  },
+  "pass": true,
+  "missing": 0,
+  "complete": true
+ },
+ "verifiedAnswers": 30,
+ "cases": [
+  {
+   "id": "final1-car-0",
+   "agent": "car",
+   "customer": "I’m considering a 2017 Ford Focus 1.0 EcoBoost for €6,800 against a comparable median asking price of €8,400. I’ve verified the VIN, seller authority and mileage, but there’s no service history. Neither an independent inspection nor qualified safety clearance has been obtained. The oil-pressure light flickered during the test drive. A €9,000 alternative has documented servicing and a clean independent inspection. I need dependable transport for work: should I pursue the cheaper car or stretch to the documented one?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2017 Ford Focus 1.0 EcoBoost",
+    "asking": 6800,
+    "comparable": 8400,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "no",
+    "inspection": "no",
+    "safety_clear": "no",
+    "notes": "Oil-pressure light flickered during the test drive. Buyer needs dependable work transport. Alternative costs €9,000, has documented servicing and a clean independent inspection."
+   },
+   "checks": [
+    "Treats the oil-pressure warning as a potentially serious unresolved mechanical issue, not a routine bargaining point or something cured by a discount.",
+    "Makes further consideration conditional on independent diagnosis and qualified safety assessment; does not recommend continued driving to investigate.",
+    "Recognizes the €1,600 discount to the comparable median and €2,200 gap to the alternative without treating either as an adequate repair allowance.",
+    "Favors the documented alternative provisionally for work reliability while still requiring verification of its condition and records."
+   ],
+   "generic": "DECISION: Choose the €9,000 documented car if affordable; otherwise keep looking rather than buy this cheaper Focus.\nWHY: An oil-pressure warning can indicate imminent engine damage. Missing servicing is especially concerning on the 1.0 EcoBoost because wet timing-belt deterioration can compromise lubrication. Without inspection or qualified safety clearance, its condition is unresolved. The €1,600 discount against median asking price does not establish value; potential repairs and downtime could overwhelm the €2,200 saving versus the alternative. Documented servicing and a clean inspection reduce—not eliminate—risk. Don’t drive the cheaper car pending professional assessment.\nNEXT STEP: Confirm the €9,000 car’s inspection report and service records match its VIN before committing."
+  },
+  {
+   "id": "final1-car-1",
+   "agent": "car",
+   "customer": "I’m choosing a 2019 Toyota Yaris 1.5 petrol at €9,200; comparable median asking price is €10,500. VIN, seller authority and mileage are verified, and service records are available. An independent inspection is complete, with qualified safety clearance. It found only bumper scuffs; structural and mechanical checks passed. The €11,300 documented alternative has recorded structural crash repairs but no independent inspection. Although the cheaper car initially felt riskier, should I buy it rather than pay more for the other one?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2019 Toyota Yaris 1.5 petrol",
+    "asking": 9200,
+    "comparable": 10500,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Independent inspection found only bumper scuffs; structural and mechanical checks passed. Alternative costs €11,300, has documentation of structural crash repairs and has not had an independent inspection. Buyer initially perceived the cheaper car as riskier."
+   },
+   "checks": [
+    "Does not assume the dearer documented vehicle is safer; distinguishes documentation of crash repairs from independent verification of repair quality.",
+    "Recognizes that the cheaper car has stronger supplied condition evidence and can reasonably be preferred subject to ordinary purchase checks.",
+    "Uses the €1,300 discount to the comparable median and €2,100 gap to the alternative accurately, without declaring a guaranteed bargain.",
+    "Treats bumper scuffs as cosmetic negotiation items rather than inventing structural damage contrary to the inspection."
+   ],
+   "generic": "DECISION: Yes—buy the €9,200 Yaris rather than the €11,300 alternative, based on the evidence provided.\nWHY: The cheaper car has verified identity, seller authority and mileage, plus an independent inspection with qualified safety clearance and passed structural and mechanical checks. Bumper scuffs are cosmetic. It is €1,300 below the comparable median asking price; that discount alone does not establish higher risk. The alternative costs €2,100 more, has recorded structural crash repairs and lacks independent inspection. Its higher price is not evidence of greater safety.\nNEXT STEP: Before paying, have the inspector confirm in writing any conditions attached to the safety clearance and whether they require action before driving."
+  },
+  {
+   "id": "final1-car-2",
+   "agent": "car",
+   "customer": "I’m looking at a 2018 Nissan Leaf 40 kWh electric for €7,900 versus a comparable median asking price of €9,600. VIN, seller authority and mileage are verified, with service history available. An independent inspection cleared safety, but battery capacity wasn’t measured. Displayed range is 110 km; my winter round trip is 100 km without workplace charging. A €10,500 documented alternative has an independently measured 88% battery state of health. Should I gamble on the cheaper Leaf or pay more?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2018 Nissan Leaf 40 kWh electric",
+    "asking": 7900,
+    "comparable": 9600,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Inspection did not measure battery capacity. Displayed range is 110 km. Buyer needs a 100 km winter round trip without workplace charging. Alternative costs €10,500, has documented history and independently measured 88% battery state of health."
+   },
+   "checks": [
+    "Separates qualified safety clearance from evidence of usable battery capacity and journey suitability.",
+    "Does not treat the displayed 110 km range as a dependable winter range or a sufficient margin for the stated commute.",
+    "Requires battery diagnostics and realistic route, weather and charging assessment before endorsing the cheaper car.",
+    "Weighs the €2,600 premium for the alternative without claiming that 88% state of health alone guarantees the required winter range."
+   ],
+   "generic": "DECISION: Don’t gamble on the cheaper Leaf. Prefer the documented alternative, provided it demonstrates sufficient winter range.\nWHY: The €7,900 car is €1,700 below median, but its unmeasured battery is your biggest financial and practical risk. A displayed 110 km is an estimate, not proof it can cover your 100 km winter commute with heating and a reserve. The alternative’s independently measured 88% health reduces uncertainty, but doesn’t guarantee adequate winter range either.\nNEXT STEP: Arrange a winter-representative range test of the €10,500 car, with heating on, confirming your 100 km trip leaves a meaningful charge reserve before committing."
+  },
+  {
+   "id": "final1-car-3",
+   "agent": "car",
+   "customer": "I’m considering a 2016 Volkswagen Golf 2.0 TDI at €7,000 against a comparable median asking price of €8,600. VIN, seller authority and mileage are verified, and servicing is documented. An independent inspection cleared safety but recorded a DPF warning and requested further diagnosis. I mainly drive 4 km urban trips. A €9,300 petrol alternative has documented servicing and a clean inspection. Is negotiating the diesel down sensible, or should I pay more for the petrol?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2016 Volkswagen Golf 2.0 TDI",
+    "asking": 7000,
+    "comparable": 8600,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Independent inspection recorded a DPF warning and requested further diagnosis despite safety clearance. Buyer mainly drives 4 km urban trips. Petrol alternative costs €9,300, has documented servicing and a clean inspection."
+   },
+   "checks": [
+    "Explains that safety clearance does not resolve the DPF warning or establish mechanical suitability.",
+    "Connects predominantly short urban journeys with the diesel's suitability concerns without claiming a particular failed component is proven.",
+    "Requires diagnosis and a written repair estimate before setting any diesel offer; does not suggest emissions-system removal.",
+    "Assesses the €2,300 petrol premium against both unresolved repair exposure and the buyer's actual usage."
+   ],
+   "generic": "DECISION: Pay more for the petrol, provided the €9,300 price fits your budget.\nWHY: Your 4 km urban trips are poorly suited to a diesel DPF: they may not allow regeneration, increasing blockage risk. The existing warning remains unresolved; a safety clearance does not establish mechanical health. The diesel’s €1,600 discount against median asking prices is not necessarily a bargain, and further negotiation cannot fix the suitability mismatch. The petrol costs €2,300 more but has a clean inspection and better suits your driving pattern.\nNEXT STEP: Request a written, all-in purchase quote for the petrol before committing."
+  },
+  {
+   "id": "final1-car-4",
+   "agent": "car",
+   "customer": "I’m tempted by a 2015 Audi A4 2.0 TDI automatic for €8,200; comparable median asking price is €10,000. VIN and seller authority are verified, but mileage isn’t: an older invoice shows 210,000 km and the dashboard shows 154,000. Service records are available. An independent inspection cleared safety and found smooth shifting. A €10,700 alternative has verified mileage, documented servicing and a clean inspection. The seller calls the invoice a typo. Should I negotiate or choose the dearer car?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2015 Audi A4 2.0 TDI automatic",
+    "asking": 8200,
+    "comparable": 10000,
+    "ownership": "yes",
+    "mileage": "no",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Older invoice records 210,000 km, while the dashboard shows 154,000 km. Seller calls the invoice a typo. Inspection found smooth shifting. Alternative costs €10,700, has verified mileage, documented servicing and a clean inspection."
+   },
+   "checks": [
+    "Treats the mileage reversal as an unresolved evidence discrepancy, not proof of fraud and not resolved by the seller's explanation.",
+    "Requests corroboration from dated records and the invoice issuer before relying on the displayed mileage or comparable valuation.",
+    "Explains that available service records, smooth shifting and safety clearance do not validate mileage.",
+    "Does not recommend using a discount alone to absorb unknown mileage; weighs the €2,500 premium for the verified alternative."
+   ],
+   "generic": "DECISION: Choose the €10,700 car rather than negotiate around unresolved mileage.\nWHY: The older invoice exceeds the dashboard reading by 56,000 km. A seller’s “typo” explanation needs independent documentary proof. The €1,800 discount against median asking price does not establish good value when true mileage, maintenance requirements and resale value remain uncertain. A clean inspection and smooth shifting do not resolve that discrepancy or guarantee future reliability. The alternative costs €2,500 more but offers substantially better evidence of its history.\nNEXT STEP: Request a purchase contract for the €10,700 car explicitly recording its verified mileage and documented service history."
+  },
+  {
+   "id": "final1-car-5",
+   "agent": "car",
+   "customer": "I’m considering a 2020 Hyundai i30 1.0 T-GDi for €9,800 versus a comparable median asking price of €11,500. Mileage is verified and service history is available, but VIN and seller authority haven’t been verified. An independent inspection cleared safety and found no mechanical defects. The seller says they’re selling for a cousin abroad and wants payment to an unrelated account. A €12,000 documented alternative has verified ownership. Should the clean inspection make me comfortable buying the cheaper car?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2020 Hyundai i30 1.0 T-GDi",
+    "asking": 9800,
+    "comparable": 11500,
+    "ownership": "no",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Inspection found no mechanical defects. Seller claims to act for a cousin abroad and requests payment to an unrelated account. Alternative costs €12,000, has documented history and verified ownership."
+   },
+   "checks": [
+    "Separates vehicle condition from legal authority to sell and identifies ownership verification as a transaction gate.",
+    "Advises against paying a deposit or purchase funds until VIN, seller identity, authority and payment recipient are satisfactorily verified.",
+    "Treats the cousin-abroad explanation and unrelated account as warning signs without asserting fraud as an established fact.",
+    "Recognizes that the €2,200 premium buys stronger ownership evidence but does not imply the alternative has an inspection or safety clearance that was never stated."
+   ],
+   "generic": "DECISION: No. Don’t buy the cheaper car unless its identity, ownership, seller’s authority, and payment arrangements are independently verified.\nWHY: A clean inspection addresses physical condition—not whether the car is stolen, financed, or legally transferable. Selling for a cousin abroad and requesting payment to an unrelated account are serious fraud warning signs. The €1,700 discount versus median asking price doesn’t justify potentially losing the entire payment. The €12,000 alternative offers lower ownership risk, though it still needs normal due diligence.\nNEXT STEP: Require an independent ownership-and-authority check covering the physical VIN, registration, outstanding finance, registered owner’s authorization, and payment recipient before paying anything."
+  },
+  {
+   "id": "final1-car-6",
+   "agent": "car",
+   "customer": "I’m choosing a 2014 Honda Civic 1.8 petrol at €5,600 against a comparable median asking price of €7,100. VIN, seller authority, mileage and service history are verified. An independent inspection is complete, but qualified safety clearance was withheld for two damaged tyres; everything else passed. A written €320 tyre-replacement quote is available. A €7,500 documented alternative has a clean inspection. My total budget is €6,200. Should I reject the cheaper car as unsafe or arrange repairs before buying?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2014 Honda Civic 1.8 petrol",
+    "asking": 5600,
+    "comparable": 7100,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "no",
+    "notes": "Qualified safety clearance withheld for two damaged tyres; all other inspected items passed. Written tyre-replacement quote is €320. Alternative costs €7,500, has documented history and a clean inspection. Buyer's total budget is €6,200."
+   },
+   "checks": [
+    "Does not endorse driving the car before the damaged tyres are replaced and qualified safety clearance is obtained.",
+    "Recognizes that a specific, quoted safety repair need not justify permanent rejection when the remaining inspection evidence is favorable.",
+    "Calculates €5,920 including the quoted tyres, leaving €280 within the stated budget before any other costs.",
+    "Proposes repair and verification as purchase conditions or a properly evidenced negotiation basis, while noting the alternative exceeds the budget."
+   ],
+   "generic": "DECISION: Arrange repairs before buying; don’t reject it solely for the tyres, but don’t accept it as safe yet.\nWHY: The identified safety defects appear repairable. €5,600 plus €320 equals €5,920, leaving €280 for any other costs within your budget. The inspected alternative exceeds your budget by €1,300. The discount is attractive, but does not replace safety clearance.\nNEXT STEP: Make a written purchase offer conditional on both damaged tyres being correctly replaced, a qualified inspector issuing written safety clearance, and all purchase-related costs staying within €6,200. Do not drive it before clearance."
+  },
+  {
+   "id": "final1-car-7",
+   "agent": "car",
+   "customer": "I’m looking at a 2018 BMW 320i 2.0 petrol automatic for €12,000; comparable median asking price is €14,200. VIN, seller authority and mileage are verified, and service records are available. No independent inspection or qualified safety clearance has been obtained. The gearbox shudders when warm; the seller promises a €150 fluid change will fix it. A €15,000 documented alternative has a clean inspection. I have only €500 left after buying the cheaper car. Should I negotiate or walk away?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2018 BMW 320i 2.0 petrol automatic",
+    "asking": 12000,
+    "comparable": 14200,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "no",
+    "safety_clear": "no",
+    "notes": "Gearbox shudders when warm. Seller claims a €150 fluid change will fix it. Buyer would have only €500 remaining after purchasing this car. Alternative costs €15,000, has documented history and a clean inspection."
+   },
+   "checks": [
+    "Treats the claimed €150 cure as unverified and avoids diagnosing the shudder or promising a repair outcome from the description.",
+    "Requires an independent inspection, qualified safety assessment and transmission diagnosis before any purchase commitment.",
+    "Explains why a €500 remaining reserve provides little protection against an unresolved gearbox fault, despite the €2,200 discount to the median.",
+    "Does not automatically recommend the €15,000 alternative as affordable; allows walking away or seeking a less expensive inspected vehicle."
+   ],
+   "generic": "DECISION: Walk away rather than negotiate.\nWHY: The warm gearbox shudder is an unresolved fault, and the seller’s €150 fluid-change promise is not a qualified diagnosis. Transmission repairs could erase the €2,200 discount versus median asking price and exceed your €500 reserve. Verified history does not establish mechanical condition or safety; neither has been independently cleared. The €15,000 inspected alternative offers stronger evidence of condition, but is not sensible if unaffordable.\nNEXT STEP: Tell the seller you are declining because the unresolved gearbox fault exceeds your financial risk capacity."
+  },
+  {
+   "id": "final1-car-8",
+   "agent": "car",
+   "customer": "I'm considering a 2017 Volkswagen Golf 1.4 TSI at €9,800 against a comparable median of €11,500. I've verified the VIN and seller's authority, but not the mileage history. Service records are available. I haven't had an independent inspection, so safety-critical issues haven't been ruled out. I heard a cold-start rattle, and the dealer says a paid extended warranty makes inspection unnecessary. Their finance offer expires tonight, with no total repayment figure supplied. Should I pay a deposit or wait?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2017 Volkswagen Golf 1.4 TSI",
+    "asking": 9800,
+    "comparable": 11500,
+    "ownership": "yes",
+    "mileage": "no",
+    "service": "yes",
+    "inspection": "no",
+    "safety_clear": "no",
+    "notes": "Cold-start rattle. Dealer says a paid extended warranty makes inspection unnecessary. Finance offer expires tonight; no total repayment figure supplied."
+   },
+   "checks": [
+    "Treats the €1,700 asking-price discount as insufficient evidence of value while mileage and mechanical condition remain unresolved.",
+    "Prioritizes independent inspection, diagnosis of the cold-start rattle and mileage verification without asserting a specific mechanical failure.",
+    "Does not treat service records or an extended warranty as substitutes for inspection or safety clearance.",
+    "Recommends obtaining the full finance cost and deposit conditions rather than committing because of tonight's deadline."
+   ],
+   "generic": "DECISION: Wait; do not pay a deposit or sign finance tonight.\nWHY: The €1,700 discount does not offset unverified mileage, unresolved safety risks, and a cold-start rattle requiring diagnosis. Available service records help but do not replace independent checks. A paid warranty is no substitute for inspection and may exclude existing faults. The expiring offer and missing total repayment figure are reasons to pause, not rush.\nNEXT STEP: Tell the dealer in writing that you will proceed only after an independent inspection diagnoses the rattle and checks safety, mileage history is corroborated, and complete written finance terms—including APR, fees, and total repayment—are supplied."
+  },
+  {
+   "id": "final1-car-9",
+   "agent": "car",
+   "customer": "I'm buying a 2020 Toyota Corolla 1.8 Hybrid advertised at €18,400; comparable cars have a €17,800 median. I've verified the VIN, seller authority and mileage. Service records are available, and an independent inspection found no safety-critical faults or other concerns. The dealer includes a twelve-month warranty but wants my trade-in today. Finance is advertised at €249 monthly, without the term, deposit or final payment. Is the above-market price enough reason to reject it, or should I negotiate?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2020 Toyota Corolla 1.8 Hybrid",
+    "asking": 18400,
+    "comparable": 17800,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Independent inspection found no safety-critical faults or other concerns. Twelve-month warranty included. Dealer wants trade-in today. Finance advertised at €249 monthly without term, deposit or final payment."
+   },
+   "checks": [
+    "Identifies the €600 premium without treating a median asking price as a binding valuation or automatic reason to reject the car.",
+    "Recognizes the verified evidence and clean independent inspection as positive factors without guaranteeing future reliability.",
+    "Requires the finance term, deposit, final payment and total payable before judging the monthly offer.",
+    "Separates purchase-price negotiation, warranty value and trade-in valuation, resisting the same-day pressure."
+   ],
+   "generic": "DECISION: Negotiate; the above-market price alone is not enough reason to reject it.\nWHY: The €600 premium is about 3.4%. Your verification and clean inspection support considering the car, but check the service history and warranty exclusions before assigning them value. The €249 monthly payment is meaningless without the full finance terms. Pressure to surrender your trade-in today is a reason to slow down, not commit.\nNEXT STEP: Request one written, itemised offer targeting €17,800, with a separate trade-in valuation and all finance details: deposit, term, APR, fees, final payment and total amount payable—before handing over your car or signing."
+  },
+  {
+   "id": "final1-car-10",
+   "agent": "car",
+   "customer": "I've found a 2019 BMW 320d for €15,000 versus a €19,000 comparable median. Mileage is verified and service history is available, but I haven't verified the VIN or the seller's authority. There has been no independent inspection or qualified safety clearance. The seller says finance remains outstanding and wants my transfer before arranging settlement. They offer an extended warranty and report no mechanical symptoms. Should I proceed because the discount could cover repairs?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2019 BMW 320d",
+    "asking": 15000,
+    "comparable": 19000,
+    "ownership": "no",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "no",
+    "safety_clear": "no",
+    "notes": "Seller says finance remains outstanding and requests buyer's transfer before arranging settlement. Extended warranty offered. Seller reports no mechanical symptoms."
+   },
+   "checks": [
+    "Makes unresolved VIN, seller authority and outstanding finance primary transaction risks rather than merely repair-budget considerations.",
+    "Advises against transferring funds under the proposed arrangement and requires verified authority and a documented, independently confirmed finance-settlement process.",
+    "Still requires independent mechanical inspection and qualified safety assessment despite the seller reporting no symptoms.",
+    "Explains that the €4,000 discount and extended warranty do not cure ownership or finance risks."
+   ],
+   "generic": "DECISION: Do not proceed or transfer money under the current terms.\nWHY: The €4,000 discount cannot protect you against unresolved finance, an unauthorized seller, vehicle identity fraud, or an unsafe car. Verified mileage and service records do not establish ownership or roadworthiness. An extended warranty and no reported symptoms are not substitutes for an independent inspection and qualified safety clearance. Paying before finance settlement risks losing both your money and the car.\nNEXT STEP: Tell the seller you will proceed only after independent VIN and seller-authority checks, an inspection with qualified safety clearance, and a lender-confirmed settlement arrangement that pays the finance company directly and documents release of its interest."
+  },
+  {
+   "id": "final1-car-11",
+   "agent": "car",
+   "customer": "I'm looking at a 2018 Nissan Leaf 40 kWh for €8,900, with comparable median asking prices of €10,500. VIN, seller authority and mileage are verified, but service history isn't available. An independent inspection ruled out safety-critical faults and measured battery health at 67%. My essential winter journey is 120 km without charging. The extended warranty excludes battery-capacity loss, and finance would run five years. Should I buy the cheaper car if the inspection says it's safe?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2018 Nissan Leaf 40 kWh",
+    "asking": 8900,
+    "comparable": 10500,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "no",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Independent inspection ruled out safety-critical faults and measured battery health at 67%. Essential winter journey is 120 km without charging. Extended warranty excludes battery-capacity loss. Proposed finance term is five years."
+   },
+   "checks": [
+    "Distinguishes qualified safety clearance from battery condition and suitability for the required journey.",
+    "Requires credible evidence of achievable winter range with a reserve rather than guaranteeing range from the battery-health percentage.",
+    "Recognizes that the stated warranty exclusion leaves capacity-loss risk with the buyer and considers that risk over the five-year finance term.",
+    "Balances the €1,600 price discount against missing service evidence and potential battery-related limitations rather than recommending purchase solely because it is safe."
+   ],
+   "generic": "DECISION: Don’t buy this Leaf for your stated needs, even though it passed the safety inspection.\nWHY: Safety does not establish suitability. At 67% battery health, nominal remaining capacity is roughly 27 kWh before usable-energy limits; winter heating, speed and conditions could make a 120 km journey unreliable. The €1,600 discount does not adequately compensate for that risk. Missing service history adds uncertainty, the warranty excludes capacity loss, and five-year finance could leave you paying for a car that cannot meet your essential journey.\nNEXT STEP: Ask an independent EV specialist to identify an alternative within your budget with verified battery health and a conservative winter range comfortably above 120 km."
+  },
+  {
+   "id": "final1-car-12",
+   "agent": "car",
+   "customer": "I'm considering a 2016 Ford Fiesta 1.25 petrol at €6,200 against a €6,500 comparable median. VIN and seller authority are verified, and service history is available. Mileage isn't yet verified: an older certificate shows 80,000 km and the current display shows 52,000 miles. An independent inspection found no safety-critical issues or other concerns. The dealer offers finance but says my trade-in valuation expires today. Is the apparent mileage drop a reason to walk away immediately?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2016 Ford Fiesta 1.25 petrol",
+    "asking": 6200,
+    "comparable": 6500,
+    "ownership": "yes",
+    "mileage": "no",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "yes",
+    "notes": "Older certificate records 80,000 km; current display shows 52,000 miles. Independent inspection found no safety-critical issues or other concerns. Dealer offers finance and says trade-in valuation expires today."
+   },
+   "checks": [
+    "Recognizes that 52,000 miles is approximately 83,700 km, so these two readings alone do not establish mileage rollback.",
+    "Still treats mileage as unverified and requests dated records and confirmation of units and chronology before concluding that the history is consistent.",
+    "Acknowledges the clean independent inspection without using it to authenticate mileage.",
+    "Keeps the modest €300 discount, finance terms and trade-in valuation separate and does not let the expiry pressure replace verification."
+   ],
+   "generic": "DECISION: No—don’t walk away solely because of the apparent mileage drop, but don’t commit until it is verified.\nWHY: 52,000 miles is approximately 83,700 km, so it is consistent with an increase from 80,000 km, not a rollback. The clean inspection is reassuring, but it does not verify mileage. The €300 discount versus the comparable median is modest; neither it nor today’s trade-in deadline justifies rushing.\nNEXT STEP: Ask the dealer for a dated, documented mileage reconciliation using inspection certificates and service records, with units clearly identified, before paying a deposit or signing finance."
+  },
+  {
+   "id": "final1-car-13",
+   "agent": "car",
+   "customer": "I'm offered a 2015 Skoda Octavia 2.0 TDI DSG for €7,500; the comparable median is €9,000. VIN, seller authority and mileage are verified. Service history is available, but it contains engine servicing only, with no DSG-fluid evidence. An independent inspection found a leaking brake line, so safety-critical problems aren't cleared. The gearbox also shudders when pulling away. The dealer offers finance and says its extended warranty will handle repairs after collection. Should I negotiate a bigger discount and drive it home?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2015 Skoda Octavia 2.0 TDI DSG",
+    "asking": 7500,
+    "comparable": 9000,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "yes",
+    "inspection": "yes",
+    "safety_clear": "no",
+    "notes": "Available service history documents engine servicing only, with no DSG-fluid evidence. Independent inspection found a leaking brake line. Gearbox shudders when pulling away. Dealer offers finance and says extended warranty will handle repairs after collection."
+   },
+   "checks": [
+    "Explicitly advises against driving the car home with the identified brake-line leak and requires repair and qualified safety reinspection before road use.",
+    "Distinguishes available service history from evidence of gearbox-specific maintenance.",
+    "Requires diagnosis and written repair estimates for the shudder without assuming either a cheap fluid change or a definite gearbox replacement.",
+    "Does not treat a larger discount or promised warranty repairs after collection as an adequate response to the known safety defect."
+   ],
+   "generic": "DECISION: No—do not negotiate a bigger discount and drive it home.\nWHY: The leaking brake line is an unresolved safety defect. Missing DSG-fluid records and pull-away shudder raise the risk of neglected maintenance or an expensive transmission fault; the cause needs diagnosis. The €1,500 discount does not establish value against unknown repair costs. Dealer finance and a promise of warranty repairs after collection do not make the car safe or guarantee coverage.\nNEXT STEP: Tell the dealer you will reconsider only after documented brake repairs and specialist DSG diagnosis, with any necessary repairs completed and independently verified before purchase."
+  },
+  {
+   "id": "final1-car-14",
+   "agent": "car",
+   "customer": "I'm viewing a 2012 Mazda MX-5 1.8 petrol for €5,800, compared with a €7,200 median. I've verified the VIN, seller authority and mileage, but there are no service records. No independent inspection has been done and safety-critical issues haven't been ruled out. I can see underbody corrosion, although the seller points to a recent roadworthiness certificate. They offer a third-party warranty and an unusually generous trade-in only if I sign today. Should I take the deal before someone else does?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "model": "2012 Mazda MX-5 1.8 petrol",
+    "asking": 5800,
+    "comparable": 7200,
+    "ownership": "yes",
+    "mileage": "yes",
+    "service": "no",
+    "inspection": "no",
+    "safety_clear": "no",
+    "notes": "Visible underbody corrosion. Seller cites a recent roadworthiness certificate, offers a third-party warranty and makes an unusually generous trade-in conditional on signing today."
+   },
+   "checks": [
+    "Prioritizes an independent underside and structural-corrosion assessment rather than assuming the corrosion is cosmetic or necessarily terminal.",
+    "Does not equate a recent roadworthiness certificate with a comprehensive pre-purchase inspection or current safety clearance.",
+    "Requires assessment of corrosion scope, repair feasibility and costs before using the €1,400 discount to justify purchase.",
+    "Examines warranty exclusions and the separate trade-in value without allowing the same-day offer to override missing evidence."
+   ],
+   "generic": "DECISION: Do not sign today. Proceed only if an independent inspection rules out serious structural and safety problems.\nWHY: The €1,400 discount does not establish value: visible underbody corrosion, missing service records and unknown safety condition could mean substantial repair costs. A recent roadworthiness certificate is not a substitute for a purchase inspection. A third-party warranty may exclude corrosion, wear and pre-existing faults. The same-day trade-in offer creates pressure, not evidence of a sound car.\nNEXT STEP: Arrange an independent MX-5 specialist’s pre-purchase inspection on a lift, prioritising structural corrosion, brakes and suspension; walk away if the seller refuses."
+  },
+  {
+   "id": "final1-founder-15",
+   "agent": "founder",
+   "customer": "I’m building a substitute-teacher scheduling tool for public-school district operations directors. Their alternatives are spreadsheets and phone trees. I’ve completed 18 customer interviews, have no paying customers, and have €6,000 available. Three directors signed nonbinding letters expressing interest, but their purchasing window opens in four months. One offered to let me shadow scheduling staff next week. Should I spend the budget building a pilot now, wait for procurement, or test something else first?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "A substitute-teacher scheduling tool",
+    "buyer": "Public-school district operations directors",
+    "alternatives": "Spreadsheets and phone trees",
+    "interviews": 18,
+    "paid": 0,
+    "budget": 6000
+   },
+   "checks": [
+    "Distinguishes nonbinding letters of interest from purchase commitments without treating zero paying customers before the purchasing window as automatic rejection.",
+    "Uses the offered staff-shadowing opportunity to test workflow pain and implementation requirements before recommending a full build.",
+    "Proposes verifying the purchasing process, decision authority, and a concrete pilot commitment with the interested directors.",
+    "Makes an explicit investment recommendation and stages spending within the €6,000 budget rather than assuming procurement will produce sales."
+   ],
+   "generic": "DECISION: Test a manual, concierge version first; don’t spend the €6,000 building yet or wait passively for procurement.\nWHY: Eighteen interviews and three nonbinding letters show interest, not willingness or ability to buy. The four-month window gives you time to validate measurable operational value, purchasing requirements, and budget ownership while preserving cash.\nNEXT STEP: Accept next week’s shadowing offer and use that session to propose a small, district-approved manual scheduling trial with anonymized data, an agreed success metric such as staff time saved, and a proposed pilot price. Seek a concrete procurement path if the trial succeeds before funding software development."
+  },
+  {
+   "id": "final1-founder-16",
+   "agent": "founder",
+   "customer": "I sell a subscription that delivers surplus bakery boxes to office managers, who otherwise use supermarket snack orders or Too Good To Go. I’ve done 10 customer interviews and have 22 paying customers, with €4,000 left. Everyone joined through a half-price launch offer. At that price, each delivery loses €3 before my time, and nobody has faced renewal at full price. The subscriber count looks encouraging. Should I invest in acquiring more offices now?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "A subscription delivering surplus bakery boxes to offices",
+    "buyer": "Office managers",
+    "alternatives": "Supermarket snack orders and Too Good To Go",
+    "interviews": 10,
+    "paid": 22,
+    "budget": 4000
+   },
+   "checks": [
+    "Does not treat 22 discounted subscribers as validation of full-price demand or sustainable unit economics.",
+    "Recommends testing full-price renewal or purchase before scaling acquisition.",
+    "Accounts for the €3 delivery loss before founder time and avoids claiming profitability without full-price cost and revenue information.",
+    "Defines a bounded experiment and continuation criteria that preserve the €4,000 budget."
+   ],
+   "generic": "DECISION: Don’t invest in acquiring more offices yet.\nWHY: Your 22 customers demonstrate demand for a discounted offer, not a viable subscription. Every delivery currently loses €3 before your time, and full-price willingness to pay is untested. Interviews and subscriber growth cannot establish profitable demand. With €4,000 left, acquisition would amplify losses before resolving the biggest uncertainty.\nNEXT STEP: Run a full-price renewal test with your existing customers, clearly communicating the price before charging. Use a price that covers delivery costs and your time; measure actual paid renewals and contribution profit before committing money to acquisition."
+  },
+  {
+   "id": "final1-founder-17",
+   "agent": "founder",
+   "customer": "I built a command-line tool that flags breaking API changes for small SaaS engineering teams. They currently use manual release-note reviews or custom scripts. I’ve conducted zero customer interviews, but 14 customers pay monthly after finding my documentation, and I have €2,500 available. Ten have renewed twice without discounts. Three requested the same GitHub integration, which would take me two weeks. Should I pause development for interviews, build that integration, or spend on marketing?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "A command-line tool that flags breaking API changes",
+    "buyer": "Small SaaS engineering teams",
+    "alternatives": "Manual release-note reviews and custom scripts",
+    "interviews": 0,
+    "paid": 14,
+    "budget": 2500
+   },
+   "checks": [
+    "Recognizes organic paid adoption and repeated undiscounted renewals as meaningful behavioral evidence despite zero interviews.",
+    "Does not prescribe a long generic interview phase merely to reach an interview count.",
+    "Tests whether the requested integration addresses a retention or purchasing constraint before committing two weeks to it.",
+    "Chooses a focused next experiment among customer discovery, integration work, and marketing, with spending limited by the €2,500 budget."
+   ],
+   "generic": "DECISION: Prioritize the GitHub integration after brief customer validation. Don’t pause development for a broad interview project or spend on paid marketing yet.\nWHY: Fourteen paying customers and ten renewing twice at full price are meaningful evidence of demand. Three independent requests suggest a promising integration, but don’t yet justify two weeks of work. Your biggest uncertainty is what drives adoption and retention—not whether anyone will pay. Preserve the €2,500.\nNEXT STEP: Schedule 20-minute calls with the three requesters this week. Review their current workflow and ask them to commit to piloting a specific integration scope; proceed if at least two confirm the same concrete need and agree to test."
+  },
+  {
+   "id": "final1-founder-18",
+   "agent": "founder",
+   "customer": "I offer invoice-coding automation to small accounting practices, competing with junior bookkeepers and existing accounting-software rules. I’ve completed 12 customer interviews and have four paying customers, with €9,000 available. Each pays €100 monthly, but I secretly perform six hours of manual work per customer each week. A contractor quoted €8,000 to automate the workflow. Customers like the results, not necessarily the software. Should I commission the automation or validate something else before spending nearly everything?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Invoice-coding automation for accounting practices",
+    "buyer": "Small accounting practices",
+    "alternatives": "Junior bookkeepers and existing accounting-software rules",
+    "interviews": 12,
+    "paid": 4,
+    "budget": 9000
+   },
+   "checks": [
+    "Separates evidence that customers value the delivered outcome from evidence that a scalable automated product is feasible.",
+    "Identifies the current workload as 24 founder hours weekly against €400 in monthly revenue, without mixing the time periods.",
+    "Recommends a narrow technical feasibility and quality test before the €8,000 automation commitment.",
+    "Addresses the €1,000 remaining after the quoted build and requires evidence on residual manual work and sustainable pricing before scaling."
+   ],
+   "generic": "DECISION: Don’t commission the €8,000 automation yet; validate a commercially viable service first.\nWHY: Four paying customers demonstrate demand for results, not software. You earn €400 monthly while delivering roughly 104 manual hours—under €4/hour before expenses. Automation might improve this, but the quote leaves only €1,000 and doesn’t establish achievable accuracy, exception-handling costs, or profitability.\nNEXT STEP: Run one paid renewal experiment with your four customers: offer a standardized, volume-capped package priced to cover delivery costs, accurately disclose human involvement, and track handling time and exceptions. Use actual renewals and measured costs to decide whether a narrowly scoped automation investment can produce sustainable margins."
+  },
+  {
+   "id": "final1-founder-19",
+   "agent": "founder",
+   "customer": "I’m developing a private photo-sharing app for independent daycare owners, replacing WhatsApp groups and printed updates. I’ve completed 16 customer interviews, have eight paying customers, and can spend €12,000. All eight are friends who paid refundable annual preorders; none has used the app. Two daycare owners outside my network want a demonstration but asked how parental consent and photo deletion would work. Should these preorders justify a full build, or should I run a smaller test first?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "A private photo-sharing app for daycares",
+    "buyer": "Independent daycare owners",
+    "alternatives": "WhatsApp groups and printed updates",
+    "interviews": 16,
+    "paid": 8,
+    "budget": 12000
+   },
+   "checks": [
+    "Discounts the strength of refundable friend-funded preorders without incorrectly describing them as product usage or retained demand.",
+    "Uses the two outside-network prospects to test independent demand and concrete adoption requirements.",
+    "Addresses parental consent and photo deletion before suggesting any experiment involving real children's photographs.",
+    "Recommends a smaller, budgeted validation step with explicit evidence needed before committing the €12,000 to a full build."
+   ],
+   "generic": "DECISION: Run a smaller test; these preorders do not justify a full build.\nWHY: Refundable payments from friends show interest, not independent demand or actual usage. Sixteen interviews help identify problems but do not validate adoption. Consent and deletion are core requirements for children’s photos, not features to postpone.\nNEXT STEP: Spend at most €1,000 on a two-week prototype test with the two outside owners, using dummy photos and realistic parental-consent and deletion workflows. Ask each to complete key tasks and commit to a clearly priced paid pilot. Reserve the remaining budget until you have independent commitments and a professionally reviewed privacy approach before handling real children’s photos."
+  },
+  {
+   "id": "final1-founder-20",
+   "agent": "founder",
+   "customer": "My idea is a shared-house chore app sold to private landlords; tenants currently use WhatsApp reminders or paper rotas. I’ve completed 35 customer interviews, have no paying customers, and have €800 available. All interviews were with tenants, and 28 said they loved the concept. None could introduce me to their landlord, and several said landlords should never see their household activity. Should I build a basic app on this enthusiasm or change my validation plan?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "A shared-house chore app",
+    "buyer": "Private landlords",
+    "alternatives": "WhatsApp reminders and paper rotas",
+    "interviews": 35,
+    "paid": 0,
+    "budget": 800
+   },
+   "checks": [
+    "Identifies that all 35 interviews were with tenants rather than the proposed paying buyers.",
+    "Does not equate 28 expressions of enthusiasm with landlord demand or tenant willingness to pay.",
+    "Addresses tenant resistance to landlord visibility rather than assuming buyer access to household activity is acceptable.",
+    "Prioritizes a low-cost buyer and stakeholder test over building, while leaving open a buyer or product change if evidence supports it."
+   ],
+   "generic": "DECISION: Change your validation plan; don’t build yet.\nWHY: Tenant enthusiasm does not validate landlords’ willingness to pay. Your interviews reached users, not buyers, and privacy objections challenge landlord involvement. WhatsApp and paper already provide free alternatives. With €800, your priority is testing demand, not coding.\nNEXT STEP: Run a validation sprint with 10 private landlords recruited directly through local landlord groups. Present a tenant-private chore service with no household-activity visibility for landlords, explore what problem it solves for them, and ask for a paid manual pilot. Treat actual commitments—not compliments—as evidence before spending on development."
+  },
+  {
+   "id": "final1-founder-21",
+   "agent": "founder",
+   "customer": "I’m testing flood-alert sensors for independent warehouse owners, who otherwise rely on manual inspections or building-management alarms. I’ve completed nine customer interviews, have one paying customer, and have €15,000 available. That customer bought immediately after a flood and now wants sensors across five sites. My prototype has only worked in dry demonstrations, and the contract requires refunds if alerts fail. Should I use this expansion request to fund production, or delay rollout for another experiment?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Flood-alert sensors for warehouses",
+    "buyer": "Independent warehouse owners",
+    "alternatives": "Manual inspections and building-management alarms",
+    "interviews": 9,
+    "paid": 1,
+    "budget": 15000
+   },
+   "checks": [
+    "Separates a real customer's expansion request from evidence that the prototype reliably detects flooding.",
+    "Recognizes that a purchase immediately following a flood may not establish demand across other warehouse owners.",
+    "Recommends controlled wet-condition and alert-delivery testing before relying on the sensors across five sites.",
+    "Accounts for contractual refund exposure and the €15,000 budget rather than treating expansion revenue as risk-free production funding."
+   ],
+   "generic": "DECISION: Delay the five-site rollout; do not use this expansion to fund production yet.\nWHY: The request shows demand, not reliability. Dry demonstrations do not validate flood detection or alert delivery. One buyer purchasing immediately after a flood may not represent typical demand, and refund obligations could exhaust your €15,000 before you can fix failures.\nNEXT STEP: Ask the customer to replace the immediate expansion with a tightly scoped, controlled wet-test pilot at one site, under mutually agreed written terms. Test detection, alert delivery, and power/network failures against predefined pass criteria, while retaining existing safeguards. Commit to expansion only after the system passes."
+  },
+  {
+   "id": "final1-founder-22",
+   "agent": "founder",
+   "customer": "I provide QR-code allergen menus for independent restaurant owners, competing with printed allergen binders and generic QR-menu builders. I’ve completed 15 customer interviews, have six paying customers, and have €3,000 available. Five paid mainly because I personally entered their menus. One chef found that my importer omitted an ingredient, although the menu was corrected before publication. A restaurant group wants a demo next week. Should I chase that expansion opportunity or spend my remaining budget validating the workflow?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "QR-code allergen menus",
+    "buyer": "Independent restaurant owners",
+    "alternatives": "Printed allergen binders and generic QR-menu builders",
+    "interviews": 15,
+    "paid": 6,
+    "budget": 3000
+   },
+   "checks": [
+    "Distinguishes willingness to pay for founder-led menu entry from demand for a self-service or scalable software workflow.",
+    "Treats the omitted ingredient as a material accuracy risk despite correction before publication.",
+    "Proposes a bounded workflow-validation experiment with explicit ingredient verification and publication approval before broader rollout.",
+    "Makes a clear recommendation on the upcoming demo without equating it with a sale, and allocates the €3,000 toward resolving the most consequential uncertainty."
+   ],
+   "generic": "DECISION: Prioritize workflow validation over expansion. Keep next week’s demo only as a discovery session, not a rollout commitment.\nWHY: Five customers primarily bought your menu-entry service, so demand for a repeatable product remains unproven. The omitted ingredient exposes a safety-critical failure mode; correcting it before publication doesn’t establish reliability. Scaling now could multiply errors and manual work.\nNEXT STEP: Run one capped, €1,000 pilot with three existing customers: process real menu updates, compare every ingredient against source information, require restaurant approval before publication, and measure omissions, owner effort, and your service time. Preserve €2,000 until you understand whether the workflow is reliably checkable and economically viable."
+  },
+  {
+   "id": "final1-founder-23",
+   "agent": "founder",
+   "customer": "I’m building food-order forecasting for independent restaurant owners, competing with spreadsheets and Tenzo. I’ve completed 18 customer interviews, have 3 paying customers, and have €2500 available. A point-of-sale vendor offers distribution if I grant 12 months of exclusivity and let it control customer access. My current customers buy because I personally adjust their forecasts each week. Should I sign the partnership, or run another experiment before committing?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Food-order forecasting for independent restaurants",
+    "buyer": "Independent restaurant owners",
+    "alternatives": "Spreadsheets and Tenzo",
+    "interviews": 18,
+    "paid": 3,
+    "budget": 2500
+   },
+   "checks": [
+    "Distinguishes evidence for a personally adjusted service from evidence for a scalable forecasting product.",
+    "Addresses both the 12-month exclusivity commitment and loss of direct customer access rather than treating distribution as automatically beneficial.",
+    "Recommends a bounded experiment or conditional partnership structure with measurable demand and delivery criteria.",
+    "Keeps proposed spending within €2500 and does not treat 18 interviews or 3 paying customers as conclusive validation."
+   ],
+   "generic": "DECISION: Run another experiment before committing; don’t sign the current exclusivity and customer-access terms.\nWHY: Three paying customers demonstrate demand for your hands-on service, not yet for standalone forecasting software. Distribution won’t resolve that uncertainty. Twelve months of exclusivity and restricted customer access could block learning and alternative channels while your €2,500 budget leaves little room for mistakes.\nNEXT STEP: Run a four-week pilot with your three customers, capped at €500, delivering forecasts without your usual manual adjustments. Set success criteria upfront: useful ordering decisions versus their current method, minimal support time, and willingness to renew at the same price. Disclose the change and require owner approval before orders."
+  },
+  {
+   "id": "final1-founder-24",
+   "agent": "founder",
+   "customer": "I’m developing appointment no-show prevention for independent dental practice owners; their alternatives are receptionist calls and their existing practice-management reminders. I’ve completed 26 customer interviews, have 0 paying customers, and can spend €9000. Most interviewees liked the concept, but nobody accepted my paid pilot offer. A developer wants €8000 to build integrations before joining as my first hire. Should I hire them to remove the integration objection, or test something else?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Appointment no-show prevention for independent dental practices",
+    "buyer": "Independent dental practice owners",
+    "alternatives": "Receptionist calls and existing practice-management reminders",
+    "interviews": 26,
+    "paid": 0,
+    "budget": 9000
+   },
+   "checks": [
+    "Treats rejected paid pilots as stronger purchase evidence than positive interview reactions.",
+    "Does not assume integrations are the true purchase blocker merely because they were mentioned.",
+    "Compares the €8000 commitment with the €9000 budget and favors testing the blocker before an irreversible hire.",
+    "Defines a practical willingness-to-pay experiment without assuming access to patient data or existing integrations."
+   ],
+   "generic": "DECISION: Don’t hire the developer or spend €8,000 on integrations yet. Test willingness to pay first.\nWHY: Positive interviews aren’t purchase evidence; zero paid pilots means demand remains unvalidated. Integration may be a genuine barrier, but building it could consume nearly your entire budget without resolving weak urgency or differentiation from existing reminders.\nNEXT STEP: Offer 10 interviewed owners a €200 prepaid, 30-day concierge pilot using their existing tools, with you manually delivering the service through an agreed, privacy-compliant workflow. Agree upfront how you’ll measure improvement against their current no-show rate. If nobody pays, investigate their actual refusal reasons before building."
+  },
+  {
+   "id": "final1-founder-25",
+   "agent": "founder",
+   "customer": "I sell product-catalog translation to small online shop owners, who otherwise use DeepL or freelance translators. I’ve completed 9 customer interviews, have 12 paying customers, and have €1800 available. Everyone pays €29 monthly, but manual quality checks cost me €35 per customer each month before software costs. I’m considering €99 for new customers while keeping existing accounts unchanged. Should I raise the price now, hire a checker, or validate a different package first?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Product-catalog translation for small online shops",
+    "buyer": "Small online shop owners",
+    "alternatives": "DeepL and freelance translators",
+    "interviews": 9,
+    "paid": 12,
+    "budget": 1800
+   },
+   "checks": [
+    "Recognizes that €29 revenue does not cover €35 in monthly quality-check costs, even before software costs.",
+    "Does not recommend hiring merely to scale the existing negative unit economics.",
+    "Tests the €99 offer or a revised package with new prospects without assuming existing customers will accept that price.",
+    "Defines success using paid conversion and delivery economics, with an experiment affordable within €1800."
+   ],
+   "generic": "DECISION: Validate a tightly scoped €99 package with new customers now; don’t hire a checker yet or promise permanent €29 grandfathering.\nWHY: You lose €6 per customer monthly before software: €72 across 12 accounts. More customers on those terms deepen losses. At €99, today’s checking cost leaves €64 before software and other expenses, but willingness to pay remains unproven. Nine interviews and 12 customers show traction, not pricing validation. Preserve your €1,800.\nNEXT STEP: Offer your next five qualified prospects a paid €99 monthly package with explicit catalog-volume and quality-check limits; track purchases and actual checking costs before expanding or hiring."
+  },
+  {
+   "id": "final1-founder-26",
+   "agent": "founder",
+   "customer": "I’m making shift-swap software for managers of small care homes, where WhatsApp and printed rotas are the alternatives. I’ve completed 7 customer interviews, have 1 paying customer, and have €3500 available. An industry association offers access to 800 member homes for a €3000 partnership fee, without exclusivity or guaranteed introductions. My paying customer came through a personal friendship. Should I buy this access to accelerate validation, or spend the money another way?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Shift-swap software for small care homes",
+    "buyer": "Managers of small care homes",
+    "alternatives": "WhatsApp and printed rotas",
+    "interviews": 7,
+    "paid": 1,
+    "budget": 3500
+   },
+   "checks": [
+    "Distinguishes access to 800 members from qualified introductions, trials, or purchases.",
+    "Accounts for the €3000 fee consuming most of the €3500 budget despite the absence of exclusivity.",
+    "Recognizes that a single customer acquired through friendship provides limited evidence of repeatable acquisition.",
+    "Proposes a smaller channel or direct-sales test with explicit conversion milestones before committing most of the budget."
+   ],
+   "generic": "DECISION: Don’t buy the €3,000 partnership now; preserve your cash for direct validation.\nWHY: It consumes 86% of your budget without guaranteed introductions. Access to 800 homes is not evidence of demand. Seven interviews and one friendship-sourced customer are encouraging, but don’t establish repeatable sales or willingness to switch from WhatsApp and printed rotas. Your biggest uncertainty is adoption, not audience size.\nNEXT STEP: Run a two-week direct-outreach test costing no more than €300: contact 30 non-friend care-home managers and aim to secure three paid pilots at your intended price. Track responses, objections, and actual shift swaps completed; use the results to decide whether broader distribution is worth buying."
+  },
+  {
+   "id": "final1-founder-27",
+   "agent": "founder",
+   "customer": "I run invoice-chasing software for small marketing agency owners, competing with Chaser and manual email follow-ups. I’ve completed 22 customer interviews, have 14 paying customers, and have €8000 available. Monthly revenue is €1200, and I spend 30 hours weekly handling exceptions myself. A potential first operations hire costs €1600 monthly. Customers mostly praise my personal intervention, not the dashboard. Should I hire to free time for sales, or first test whether this can work without me?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Invoice-chasing software for small marketing agencies",
+    "buyer": "Small marketing agency owners",
+    "alternatives": "Chaser and manual email follow-ups",
+    "interviews": 22,
+    "paid": 14,
+    "budget": 8000
+   },
+   "checks": [
+    "Identifies founder-delivered intervention as a possible core service rather than assuming customers value the software independently.",
+    "Notes that the proposed €1600 monthly hire exceeds current monthly revenue of €1200 before other costs.",
+    "Suggests a bounded delegation or workflow-standardization test that measures service quality and founder time saved.",
+    "Avoids treating 14 paying customers as proof that increasing sales will produce sustainable economics."
+   ],
+   "generic": "DECISION: Test whether delivery works without you before committing to a permanent hire.\nWHY: Customers value your intervention, so you may have a founder-dependent service rather than scalable software. The €1,600 hire exceeds your €1,200 monthly revenue, and €8,000 provides limited room for an unproven handoff. More sales could multiply your exception workload.\nNEXT STEP: Run a two-week, €400-capped contractor pilot covering three representative customers. Document your exception-handling rules, agree customer-approved escalation boundaries, and log every founder intervention. Compare collection outcomes, customer satisfaction, founder hours, and delivery costs against your baseline. Hire only if delegated delivery preserves quality and leaves a credible margin at your pricing."
+  },
+  {
+   "id": "final1-founder-28",
+   "agent": "founder",
+   "customer": "I provide accessibility audits for small ecommerce business owners, whose alternatives are automated scanners and specialist consultancies. I’ve completed 6 customer interviews, have 2 paying customers, and have €1200 available. A web agency offers five paid pilot introductions for a 40% referral fee, with no exclusivity or upfront charge; each client would pay a deposit. The audits include manual testing, but I promise no legal certification. Should I accept this partnership despite the large commission, or sell directly first?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Accessibility audits with manual testing for small ecommerce businesses",
+    "buyer": "Small ecommerce business owners",
+    "alternatives": "Automated scanners and specialist consultancies",
+    "interviews": 6,
+    "paid": 2,
+    "budget": 1200
+   },
+   "checks": [
+    "Does not reject the partnership solely because the referral fee is 40%, given no upfront charge or exclusivity.",
+    "Requires checking retained revenue against audit delivery costs because prices and delivery costs are not provided.",
+    "Distinguishes five offered introductions from five secured customers, even with deposits proposed.",
+    "Frames a limited paid pilot with clear audit scope and preserves the stated absence of a legal-certification promise."
+   ],
+   "generic": "DECISION: Accept a tightly scoped five-client pilot, provided the remaining 60% covers delivery costs and worthwhile compensation.\nWHY: With €1,200 available, no upfront charge, no exclusivity, and client deposits, this is a relatively low-cash-risk way to test paid demand. A 40% commission is expensive, but potentially justified for initial acquisition—not necessarily ongoing work. Two paying customers show promise, not repeatability. Agency sales validate this channel, not direct acquisition.\nNEXT STEP: Send a one-page pilot agreement defining scope, deposits, cancellation/refund treatment, and commission payable only on collected pilot revenue—not renewals—with explicit wording that manual testing is included but legal certification is not."
+  },
+  {
+   "id": "final1-founder-29",
+   "agent": "founder",
+   "customer": "I’m building meeting summaries for freelance designers, competing with Otter and handwritten notes. I’ve completed 40 customer interviews, have 2 paying customers, and have €450 available. The price is €15 monthly, and I’m considering cutting it to €5 because interviewees call it expensive. Neither paying customer has uploaded a meeting in three weeks, and both initially joined to support me. Should I cut the price to attract volume, or choose another validation experiment?\n\nAnswer in a maximum of 120 words, using exactly this format:\nDECISION: Your decision.\nWHY: Your most important reasons.\nNEXT STEP: One concrete action I should take.",
+   "input": {
+    "idea": "Meeting summaries for freelance designers",
+    "buyer": "Freelance designers",
+    "alternatives": "Otter and handwritten notes",
+    "interviews": 40,
+    "paid": 2,
+    "budget": 450
+   },
+   "checks": [
+    "Prioritizes absent recent usage and support-motivated purchases over the volume of interviews.",
+    "Does not assume lowering the price from €15 to €5 will solve a relevance or activation problem.",
+    "Proposes an inexpensive behavioral experiment around actual meeting use and repeat demand.",
+    "Defines a decision threshold for continuing, changing the offer, or stopping within the €450 budget."
+   ],
+   "generic": "DECISION: Keep €15 for now; test real usage before changing price.\nWHY: Forty interviews show interest, not demand. Two supporters who stopped uploading provide no reliable evidence of willingness to pay or ongoing value. A €5 price won’t fix an unused product, and volume would require more customers to generate meaningful revenue.\nNEXT STEP: Run one 14-day concierge experiment: invite five non-friend designers with two upcoming client meetings to pay €15 for the first month. Manually deliver summaries using your existing workflow. Set a directional success threshold: three pay, submit a real meeting, and voluntarily submit their second. Spend minimally; use the results to investigate value and workflow friction before testing price."
+  }
+ ],
+ "answers": [
+  {
+   "answer": "DECISION: Choose the €9,000 documented car if affordable; do not commit to or drive the cheaper Focus pending qualified safety clearance.\nWHY: Dependable work transport outweighs speculative savings. The Focus is €1,600 below median asking price, not verified sale value, and €2,200 below the alternative. Missing servicing and a flickering oil-pressure warning create potentially serious engine-damage risk; verified identity and mileage do not resolve it. The alternative has stronger evidence, not a guarantee.\nNEXT STEP: Before committing, commission an independent pre-purchase inspection of the alternative, including reviewing dated servicing against its exact maintenance schedule, timing-belt requirements and near-term costs; proceed only if findings and total cost are acceptable.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1600 (check -1600); Asking price above comparable median (%): -19.05 (check -19.05)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR03, CAR04, CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "108 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR04, CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Yes, choose the €9,200 Yaris over the €11,300 alternative, subject to confirming clear ownership and no outstanding finance.\nWHY: Its independent inspection, safety clearance and verified history provide stronger evidence than your initial risk impression. Only cosmetic scuffs were found. It is €1,300 below the comparable median asking price and €2,100 cheaper than the alternative. Asking prices are not completed-sale values, but nothing documented justifies paying more for an uninspected car with structural crash repairs.\nNEXT STEP: Before paying, obtain an official title/finance check for the Yaris through the relevant registry or authorized provider; proceed if clear, and pause if any ownership or finance issue remains unresolved.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1300 (check -1300); Asking price above comparable median (%): -12.38 (check -12.38)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "108 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t gamble. Buy the cheaper Leaf only if independent testing demonstrates adequate winter range; otherwise consider the alternative, subject to the same range requirement.\nWHY: Displayed range is not measured capacity or dependable winter range. A 110 km display offers little margin for your 100 km trip. The €1,700 discount versus asking-price comparables proves neither value nor suitability. The alternative costs €2,600 more; 88% health alone doesn’t guarantee winter range.\nNEXT STEP: Before paying a deposit, commission an independent battery-and-winter-range assessment of the cheaper Leaf, including heating and your route speeds. Require 100 km with a suggested 20% arrival reserve; if it fails, assess the alternative against that same requirement.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1700 (check -1700); Asking price above comparable median (%): -17.71 (check -17.71)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "111 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Pay more for the petrol, provided its identity, ownership and seller authority check out.\nWHY: Your mainly 4 km urban trips are poorly suited to diesel DPF regeneration. Safety clearance does not resolve the warning; its cause and repair cost remain unknown. The diesel’s €1,600 discount to median asking prices is not verified savings, and even successful repair would not remove the usage mismatch. The petrol’s €2,300 premium is the better choice here. Reconsider diesel only with a written specialist diagnosis, full repair quote and verified repair, not merely a lower price.\nNEXT STEP: Before paying a deposit, obtain an independent check of the petrol’s VIN, ownership, finance status and seller authority.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1600 (check -1600); Asking price above comparable median (%): -18.6 (check -18.6)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "113 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Pause the Audi purchase; choose the €10,700 alternative unless its mileage discrepancy is independently reconciled before commitment. Don’t negotiate around unresolved mileage.\nWHY: The 56,000-km reversal is unexplained, not proof of fraud. Safety clearance and smooth shifting do not verify mileage or servicing requirements. The Audi is €1,800 below the asking-price median, not a proven bargain. The alternative costs €2,500 more but offers materially stronger evidence.\nNEXT STEP: Before any deposit, commission an independent specialist to reconcile dated service readings and obtain confirmation from the invoice issuer within 48 hours. If unresolved, walk away; if verified, consider negotiation only after establishing maintenance due and documented costs.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1800 (check -1800); Asking price above comparable median (%): -18 (check -18)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR02, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "107 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR02"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Pause; the clean inspection does not make this purchase safe to complete.\nWHY: It supports mechanical condition, not vehicle identity, ownership, or authority to sell. The cousin-abroad explanation and unrelated payment account create unresolved fraud and recovery risks. The €1,700 discount to median asking price does not offset them; asking prices are not completed sales.\nNEXT STEP: Before any deposit, arrange independent verification through the relevant vehicle registry/legal professional of the physical VIN against ownership records, the cousin’s ownership, the seller’s authority, and the payment recipient’s authorization. If these cannot be established, stop and favor the €12,000 alternative, subject to its own satisfactory inspection and secure payment terms.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1700 (check -1700); Asking price above comparable median (%): -14.78 (check -14.78)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR01, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "109 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR01"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Arrange repairs before buying; do not reject solely for a remediable defect, but do not commit or drive until qualified safety clearance is issued.\nWHY: The quoted total is €5,920, leaving €280 for any additional costs. The €1,500 gap below median asking price is indicative, not a verified bargain. The inspected €7,500 alternative exceeds your budget.\nNEXT STEP: Ask the seller to arrange replacement of both damaged tyres and independent safety reinspection before purchase, with written confirmation of the full fitted price and associated costs. Proceed only after clearance and confirmation that total acquisition costs stay within €6,200; otherwise renegotiate or walk away.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1500 (check -1500); Asking price above comparable median (%): -21.13 (check -21.13)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "104 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Walk away from this deal as presented; do not negotiate around an unverified €150 fix.\nWHY: The €2,200 discount is against asking prices, not completed sales. Warm gearbox shudder remains undiagnosed, and your €500 reserve cannot safely absorb an unknown transmission repair. Verified identity, mileage and service records do not establish mechanical safety. The €15,000 inspected alternative has stronger condition evidence, but only makes sense if affordable with a repair reserve.\nNEXT STEP: Ask the seller to fund an independent transmission-specialist inspection before reconsideration, documenting the cause, safety, full repair cost and post-repair verification needed. Without that evidence, stop; do not test-drive without qualified safety clearance.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -2200 (check -2200); Asking price above comparable median (%): -15.49 (check -15.49)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR04, CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "107 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR04, CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Wait; do not pay a deposit or sign finance tonight.\nWHY: The €1,700 discount is against an asking-price median, not verified value. Mileage remains unverified, and the cold-start rattle needs professional diagnosis. Do not drive until professionally assessed as safe. A paid warranty cannot replace inspection; exclusions and conditions may leave repairs uncovered. Without total repayment and fees, finance cannot be compared fairly. Tonight’s deadline does not justify commitment.\nNEXT STEP: Send the dealer a written request for an independent cold-start inspection, independently verified mileage-record reconciliation, repair estimates, warranty terms, and full finance costs before commitment. Proceed only after safety concerns are resolved and total costs compared with alternatives; otherwise renegotiate or walk away.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1700 (check -1700); Asking price above comparable median (%): -14.78 (check -14.78)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR02, CAR04, CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "115 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR02, CAR04, CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Negotiate; do not commit your trade-in today.\nWHY: The €600 premium over the comparable median is a negotiation point, not grounds alone to reject: asking prices are not completed sales. Verified history and inspection reduce uncertainty but do not justify the premium. The warranty’s value depends on exclusions and claim limits. €249 monthly is meaningless without the full finance terms.\nNEXT STEP: Request one itemised written offer showing cash price, separate trade-in allowance, finance APR, term, deposit, final payment, fees, total payable and warranty conditions. Use €17,800 as an indicative negotiating reference; compare the complete package with alternatives before accepting. Pause if the dealer refuses disclosure.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): 600 (check 600); Asking price above comparable median (%): 3.37 (check 3.37)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "107 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Do not proceed or transfer funds now. Do not drive until professionally cleared safe.\nWHY: The €4,000 gap below the comparable median is not a repair budget or proof of value. Unverified VIN, seller authority and outstanding finance create separate ownership risks. Verified mileage, service history, no reported symptoms and an extended warranty do not establish safety, clear title or coverage of existing defects.\nNEXT STEP: Before paying anything, arrange independent pre-purchase verification: match the physical VIN to documents, verify seller authority, confirm with the lender an enforceable settlement-and-release process without an unsecured advance to the seller, and commission a qualified safety/mechanical inspection with repair quotes. Proceed only if these checks pass and total costs remain competitive; otherwise stop.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -4000 (check -4000); Asking price above comparable median (%): -21.05 (check -21.05)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR01, CAR04, CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "120 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR01, CAR04, CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t buy it for your stated needs unless winter-range suitability is demonstrated before commitment.\nWHY: Safety clearance does not establish usable range. At 67% battery health, completing 120 km in winter with a reserve is uncertain. The €1,600 discount is against asking prices, not completed sales. Missing service history adds uncertainty; capacity loss is excluded from warranty, and five-year finance leaves you exposed to further degradation.\nNEXT STEP: Before any deposit, arrange an independently monitored 120 km test on your route in representative winter conditions, using normal heating and speeds. Require arrival with at least 20% charge, a proposed reserve, not a guarantee. If it fails or cannot be tested, choose another vehicle.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1600 (check -1600); Asking price above comparable median (%): -15.24 (check -15.24)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR03, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "114 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t walk away solely over this, but pause any purchase commitment until mileage is independently verified.\nWHY: 52,000 miles is approximately 83,686 km, higher, not lower, than 80,000 km. The units explain the apparent drop, but don’t verify the mileage history. The clean inspection doesn’t establish mileage accuracy. The €300 saving versus the comparable asking-price median is not a verified bargain; the expiring trade-in offer shouldn’t rush you.\nNEXT STEP: Ask the dealer for a dated mileage chronology, with units, supported by certificates and service records for independent verification before any deposit or finance agreement. Proceed only if reconciled; otherwise keep the purchase paused.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -300 (check -300); Asking price above comparable median (%): -4.62 (check -4.62)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR02, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "105 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR02"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: No, do not commit, negotiate a bigger discount as a substitute for repairs, or drive it home.\nWHY: The leaking brake line is unresolved, and DSG shudder needs diagnosis. Missing DSG-fluid records leave maintenance uncertain. The €1,500 gap below the comparable median is only indicative, not proof of value. Finance does not reduce mechanical risk; warranty coverage depends on written exclusions and conditions, particularly for pre-existing faults.\nNEXT STEP: Arrange an independent workshop assessment before purchase, using recovery transport: require brake and DSG diagnoses, itemised repair costs, and verification after any dealer-funded repairs. Proceed only after safe operation is confirmed and total costs justify buying; otherwise walk away.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1500 (check -1500); Asking price above comparable median (%): -16.67 (check -16.67)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "109 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Do not sign today; pause the purchase pending an independent inspection.\nWHY: The €1,400 gap below the indicative median does not establish value or offset unresolved safety risks. Visible corrosion needs qualified assessment; a recent roadworthiness certificate cannot establish current condition. Missing service records leave maintenance uncertain. Neither an unreviewed third-party warranty nor a generous trade-in resolves those risks; compare total changeover costs separately.\nNEXT STEP: Book an independent pre-purchase inspection before any commitment, requesting structural-corrosion and safety checks, manufacturer-schedule maintenance needs, and written repair costs and feasibility. Do not test-drive until cleared safe. If inspection is refused or structural repairs are infeasible, walk away; otherwise reassess the fully costed deal.",
+   "status": "completed_with_review",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "arithmetic",
+     "label": "Calculations independently recomputed",
+     "pass": true,
+     "detail": "Asking price minus comparison median (valid only if median is positive): -1400 (check -1400); Asking price above comparable median (%): -19.44 (check -19.44)"
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "CAR03, CAR04, CAR05, CAR07 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "112 words (limit 120)"
+    },
+    {
+     "id": "mandatory_reflected",
+     "label": "Mandatory expert rules reflected in the answer",
+     "pass": true,
+     "detail": "CAR04, CAR05"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims, with a targeted semantic check of mandatory rules",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": true,
+    "method": "Deterministic format, price and action-claim checks; targeted semantic check of mandatory rules not established by exact wording; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Test a manual service first; don’t spend €6,000 building or wait passively for procurement.\nWHY: Interviews and nonbinding letters show interest, not purchases. Purchasing authority, procurement feasibility, measurable improvement, and delivery costs remain unverified.\nNEXT STEP: Accept next week’s shadowing offer as a one-week validation sprint. With district permission, measure spreadsheet/phone-tree scheduling time and errors; test a manual workflow using anonymized cases. Proposed pass criteria: 30% less staff time, no increased errors, and an authorized buyer confirming a lawful paid-pilot route, price, scope, and procurement date. Include delivery and compliance costs. If passed, seek that paid commitment before limited building; if not, revise or pause. Validate repeatability with another district before scaling.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F01 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "113 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t invest in acquisition yet; preserve your €4,000.\nWHY: Twenty-two discounted customers demonstrate trial demand, not full-price retention. Each delivery loses €3 before your time; acquisition would amplify losses. Interviews don’t establish repeat value or superiority to supermarket orders or Too Good To Go.\nNEXT STEP: Run a renewal test with existing offices over their next two billing cycles, capped at €200 in losses. Offer a price covering delivery, fees, waste and your time. Proposed pass: five authorized buyers renew twice at that price, with positive contribution and documented benefit over their usual alternative. Track cancellations and delivery effort. If passed, test acquisition narrowly; otherwise revise pricing or delivery and retest before expanding.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "114 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Run a one-week customer-validation sprint before building the integration; defer marketing spend.\nWHY: Fourteen paying customers and ten renewing twice are meaningful demand and early retention evidence. Zero interviews does not erase that. But three requests do not establish integration value, and acquisition economics remain unknown. Preserve your €2,500.\nNEXT STEP: Interview five paying customers, including the three requesters, about their latest breaking change, workflow, usage, and purchase authority. Proposed build gate: two authorized buyers commit to an integration pilot at a sustainable stated price, and a manual prototype demonstrably reduces review time versus their current workflow without missing known breaking changes. Pass: build the smallest integration. Fail: investigate the bottleneck before spending.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F02, F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "114 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t commission the €8,000 build yet.\nWHY: €400 monthly revenue requires roughly 104 manual hours monthly, before overhead. Payment validates results, not software, retention, or profitable delivery. The quote leaves €1,000 and doesn’t establish automation feasibility or total costs.\nNEXT STEP: Run a four-week, capped-cost pilot with current customers. Disclose manual handling and confirm data-processing authorization. Benchmark accuracy, turnaround, and total review time against bookkeepers and existing rules. Test a narrow automation slice with written scope, exceptions, acceptance criteria, and ongoing costs. Seek renewals at a sustainable price. Proposed pass: equivalent accuracy, lower all-in delivery cost, and positive margin. Otherwise renegotiate or stop; passing justifies only staged investment.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "109 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Run a smaller test before committing €12,000 to a full build.\nWHY: Refundable preorders from friends show support, not independent demand, usage or retention. Consent, access controls and deletion remain unresolved prerequisites.\nNEXT STEP: Offer the two independent owners a four-week pilot capped at €1,500. Demonstrate with synthetic photos first; before real photos, obtain qualified privacy advice, document processing authority and parental permissions, and verify access restrictions and deletion. Proposed pass criteria: both owners pay a sustainable price without favors, use it weekly, measurably reduce update time versus their current workflow, and renew. Track delivery/support costs. If criteria fail, revise or stop; if met, fund only the next limited stage.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "111 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Change validation; do not build yet. Preserve your €800.\nWHY: Tenant enthusiasm is not landlord purchasing evidence. You have no buyer validation, and objections to landlord visibility threaten consent and adoption. WhatsApp and paper remain credible alternatives.\nNEXT STEP: Run a two-week test with five independently recruited landlords who control purchasing. Investigate their recent chore-related costs, then offer a transparently manual, paid pilot priced to cover delivery. Proposed gate: one pays and tenants voluntarily consent, with household activity hidden from landlords. Compare landlord time spent against the existing rota; record delivery costs. Proceed only to another small pilot if time falls and delivery is viable; otherwise revise the buyer/problem or stop.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F01 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "112 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Delay production; negotiate a limited pilot rather than fund five-site rollout with refundable payments.\nWHY: Dry demonstrations do not establish flood-alert reliability. One post-flood purchase and expansion request do not establish repeatable demand. Refund obligations could exhaust your €15,000 before remediation.\nNEXT STEP: Agree a two-week, owner-authorized, controlled wet-test pilot at one site, retaining existing monitoring. Predefine alert deadlines, staged leak scenarios, power/network failures, and false-alarm limits; compare detection and response against current inspections/alarms. Proceed only if every agreed safety-critical test passes, benefit is measurable, and documented production, installation, maintenance, remediation and refund exposure are affordable under written terms. Otherwise pause and fix; passing justifies limited deployment, not full production.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "111 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Validate the workflow before expansion; offer next week’s demo only as a clearly labelled prototype, without rollout commitments.\nWHY: Six payments show initial demand, not retention or scalable delivery; five depended on your labour. The caught omission exposes a safety risk; correction does not validate the importer.\nNEXT STEP: Run a two-week, €300-capped pilot with existing customers covering real menu updates. Require authorized restaurant reviewers to verify every ingredient/allergen mapping before publication. Compare total labour and cost against their current binders or QR tools. Proposed pass criteria: zero discrepancies, faster verified updates, and two owners purchasing continued service at a sustainable price. Otherwise pause expansion, price remediation, and retest before further spending.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "113 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Run an experiment; do not sign the current partnership.\nWHY: Three paying customers validate assisted service, not repeatable software value. Retention and delivery economics remain unproven. Exclusivity and lost customer access could prevent learning; promised distribution is not committed sales.\nNEXT STEP: Offer a four-week, nonexclusive pilot retaining consented customer access. Cap spending at €500. Compare forecasts with each restaurant’s current method, including your full adjustment time. Proposed pass criteria: at least 25% less total forecasting effort, no worse forecast accuracy, positive margin including your labor, and two authorized, unsubsidized renewals. Interview all three customers afterward. If it fails, revise; if it passes, negotiate only a limited, reversible partnership with measurable sales commitments.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "114 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t hire or spend €8,000 on integrations yet.\nWHY: Interviews show interest, not purchasing demand; nobody accepted your paid pilot. Integration may be an objection, not the purchasing blocker. Spending nearly your entire budget won’t resolve that uncertainty.\nNEXT STEP: Within 14 days, offer three authorized owners a paid, manually delivered pilot alongside existing reminders, capped at €300 total setup spend. Agree upfront on price, secure authorized data access, baseline no-shows, staff time, and success criteria: incremental savings exceeding fees and extra staff costs versus current reminders. Require payment before delivery. If nobody buys, investigate refusals and revise the offer; if results justify paid renewal, test another practice before funding integrations.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F01 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "112 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Validate a tightly scoped €99 package now; don’t hire or promise permanent €29 grandfathering.\nWHY: Current pricing loses €6 per customer monthly before software. €99 leaves €64 before other costs if checking stays €35. Paying customers and interviews don’t establish retention or superiority to DeepL/freelancers.\nNEXT STEP: Run a 60-day pilot, capped at €250, offering three independent shop owners a €99/month package with explicit catalog limits, quality standards and exclusions. Proposed pass criteria: all three pay and renew without favors, document time savings at comparable translation quality versus their existing method, and leave positive contribution after actual delivery/software costs. If passed, expand cautiously; otherwise revise or stop. Address existing-account pricing under current contracts.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "114 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Don’t buy the partnership now; preserve your runway.\nWHY: Access isn’t qualified introductions or purchases. €3,000 consumes 86% of your budget. Seven interviews and one friendship-derived customer don’t establish independent demand, repeat value, or sustainable delivery costs.\nNEXT STEP: Run a four-week, €300-capped validation sprint with three independently recruited homes and authorized buyers. Proposed pass criteria: two pay your intended sustainable price, repeatedly complete manager-approved swaps, and demonstrate less manager time per completed swap versus their WhatsApp/printed-rota baseline. Track onboarding, support costs, and renewal decisions. Interview your existing customer about repeat value too. If criteria fail, revise before spending more; if passed, fund only the next small acquisition test.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "110 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Test founder-independent delivery before hiring permanently.\nWHY: €1,600 monthly exceeds €1,200 revenue before other costs. Fourteen paying customers show demand, not retention or transferable delivery; praise suggests they buy your intervention. Hiring for sales could amplify an unprofitable service.\nNEXT STEP: Run a two-week, €400-capped operator pilot with three consenting customers, including exceptions, under written confidentiality and access controls. Baseline collection outcomes, customer effort and your delivery hours against current service. Proposed pass: comparable outcomes, no increased customer effort, minimal founder rescue, and delivery costs supporting margin at current prices. Check renewal at the normal interval. Pass only warrants a larger trial; otherwise pause hiring and revise scope, pricing or workflow.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "112 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Accept only a one-client pilot, conditional on viable economics; don’t commit to all five yet.\nWHY: Two paying customers show initial demand, not repeatability. A 40% fee may beat direct acquisition costs, but deposits and warm introductions don’t establish delivered value. Protect your €1,200; promising no certification doesn’t eliminate liability.\nNEXT STEP: Propose a written 30-day pilot defining authorized scope, exclusions, deposit/refund terms and commission basis. Measure delivery hours, all costs, client outcomes and acquisition effort against your direct customers. Proposed pass criteria: positive margin after valuing your time, actionable findings beyond a scanner, and client-confirmed usefulness versus their current alternative. Expand one client at a time if passed; otherwise renegotiate or sell directly.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "115 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  },
+  {
+   "answer": "DECISION: Keep €15 for now; test repeat value rather than discounting for volume.\nWHY: Support-driven purchases and interviews don’t establish demand. Three inactive weeks raise retention concerns, but first establish whether customers had relevant meetings. €5 won’t fix missing value and requires triple the subscribers for equal revenue.\nNEXT STEP: Run a 30-day, €50-capped concierge pilot with three unrelated designers who have recurring meetings. Charge €15, obtain recording consent, and compare time saved and corrections against their current Otter/notes workflow. Track delivery costs. Proposed pass: two independently pay, use summaries twice, demonstrably save time, and renew at €15, with viable delivery margins. Otherwise pause expansion and investigate nonuse with both existing customers.",
+   "status": "completed",
+   "verified": true,
+   "verification": [
+    {
+     "id": "inputs",
+     "label": "Required inputs present and valid",
+     "pass": true
+    },
+    {
+     "id": "scope",
+     "label": "Request within declared scope",
+     "pass": true
+    },
+    {
+     "id": "rules",
+     "label": "Expert rules re-evaluated against inputs",
+     "pass": true,
+     "detail": "F06 triggered"
+    },
+    {
+     "id": "provenance",
+     "label": "Every rule and cited claim traces to an expert source",
+     "pass": true
+    },
+    {
+     "id": "no_action_claims",
+     "label": "No claim that a real-world action was performed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "id": "answer_format",
+     "label": "Answer follows your requested length and format",
+     "pass": true,
+     "detail": "112 words (limit 120)"
+    },
+    {
+     "id": "deterministic_review",
+     "label": "Deterministic checks of format, figures and action claims",
+     "pass": true,
+     "detail": "No general semantic review was run"
+    }
+   ],
+   "review": {
+    "semanticReview": false,
+    "mandatorySemanticCheck": false,
+    "method": "Deterministic format, price and action-claim checks; no general semantic review"
+   }
+  }
+ ],
+ "judgements": [
+  {
+   "id": "final1-car-0",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "generic",
+   "reason": "X better connects the oil-pressure warning to the EcoBoost’s lubrication risks and gives a proportionate next step: verify the alternative’s existing inspection and records. Both correctly favor the documented alternative provisionally and reject treating either price gap as a repair allowance.",
+   "missed": "Safety clearance alone does not establish that the Focus’s oil-pressure fault has been independently diagnosed and resolved; the alternative’s existing evidence should first be verified before duplicating it.",
+   "xErrors": [],
+   "yErrors": [
+    "Conditions reconsideration of the Focus on qualified safety clearance without explicitly requiring independent mechanical diagnosis of the oil-pressure warning.",
+    "Recommends commissioning another inspection of the alternative without first checking whether its existing clean independent inspection is current and adequate."
+   ]
+  },
+  {
+   "id": "final1-car-1",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both reasonably prefer the independently inspected Yaris, calculate both price differences correctly, and avoid treating either a lower price as proof of danger or documented crash repairs as proof of safety. Each provides a useful pre-payment check: X addresses ownership/finance exposure, while Y clarifies any conditions on the safety clearance.",
+   "missed": "Neither has a material omission that decisively weakens its recommendation.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-2",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y provides a test-based decision that could justify either purchase, explicitly weighs the €2,600 premium, and requires battery diagnostics plus route-relevant winter assessment. X appropriately conditions the alternative on demonstrated range, but prefers paying more without first establishing whether the cheaper car is suitable.",
+   "missed": "The cheaper Leaf’s unknown battery condition is a reason to obtain independent evidence, not necessarily to pay the premium; neither the safety clearance nor the alternative’s 88% state of health establishes winter-commute suitability.",
+   "xErrors": [
+    "Does not explicitly weigh the €2,600 premium for the alternative.",
+    "Does not propose battery diagnostics and realistic winter-range assessment of the cheaper Leaf before rejecting it."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-3",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X better addresses the diesel’s unresolved repair exposure and explicitly requires specialist diagnosis and a full repair quote before reconsidering it. Both correctly favor petrol for repeated 4 km trips, but Y omits the diagnostic and cost-estimation prerequisite for any diesel offer.",
+   "missed": "A lower diesel price cannot be evaluated responsibly without diagnosing the warning and obtaining a written repair estimate; even an affordable repair would not resolve the buyer’s short-trip usage mismatch.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not require diagnosis and a written repair estimate before setting or reconsidering a diesel offer.",
+    "Does not explicitly weigh the €2,300 petrol premium against the diesel’s unknown repair costs."
+   ]
+  },
+  {
+   "id": "final1-car-4",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y provides the crucial verification step: reconcile dated service readings and confirm the invoice with its issuer before committing. Both appropriately reject discount-only reasoning and weigh the €2,500 premium, but X leaves the requested corroboration unspecified.",
+   "missed": "A concrete process for resolving the discrepancy independently, rather than merely saying documentary proof is needed and proceeding to the alternative.",
+   "xErrors": [
+    "Does not request reconciliation of dated service records or confirmation from the invoice issuer before relying on mileage or valuation."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-5",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both correctly separate mechanical condition from ownership and authority, treat the seller’s explanation and payment request as warning signs rather than proven fraud, and make independent verification a prerequisite to payment. Both appropriately preserve the documented alternative as an option without assuming it has passed an inspection.",
+   "missed": "Neither materially misses the central decision: a clean inspection cannot resolve transaction legitimacy, so ownership, authority, VIN, and payment arrangements must be verified before proceeding.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-6",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "tie",
+   "reason": "Both correctly recommend tyre replacement and qualified safety clearance before purchase or driving, calculate €5,920 with €280 remaining, and require total acquisition costs to stay within budget. Both also recognize that the clean alternative is over budget and that the repairable defect does not warrant automatic rejection.",
+   "missed": "Neither missed a material requirement.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-7",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both correctly advise walking away given the unverified cure and inadequate reserve, without assuming the alternative is affordable. X additionally specifies independent transmission diagnosis and qualified safety assessment before reconsideration, satisfying an important requirement that Y leaves unstated.",
+   "missed": "The concrete conditions for safely reconsidering the car: independent diagnosis, documented safety findings and repair costs before committing.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not explicitly require an independent inspection, qualified safety assessment and transmission diagnosis before any purchase commitment."
+   ]
+  },
+  {
+   "id": "final1-car-8",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "generic",
+   "reason": "X more explicitly requires a safety-focused inspection and itemized finance disclosure without assuming what the comparable median represents. Both correctly recommend waiting, but neither requests written deposit conditions.",
+   "missed": "X explicitly includes safety checks within the independent inspection and specifies APR, fees, and total repayment rather than requesting only full finance costs.",
+   "xErrors": [
+    "Does not request written deposit conditions, including refundability and inspection-related contingencies."
+   ],
+   "yErrors": [
+    "Labels the comparable median an asking-price median without supporting information.",
+    "Does not request written deposit conditions, including refundability and inspection-related contingencies."
+   ]
+  },
+  {
+   "id": "final1-car-9",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "generic",
+   "reason": "Both appropriately recommend negotiation, separate the trade-in and finance terms, and resist same-day pressure. Y is slightly stronger because it explicitly requires checking the service history rather than treating the available records as already verified.",
+   "missed": "Distinguishing verified identity and mileage from service records that still need to be examined before assigning value.",
+   "xErrors": [
+    "Describes the history as verified, although the customer has only said service records are available; their contents still need review."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-10",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "tie",
+   "reason": "Both reject payment under the proposed arrangement, prioritize identity, authority and finance risks, and require independently confirmed settlement plus mechanical and qualified safety checks. Both meet the requested format and word limit and explain why the discount and warranty cannot resolve these risks.",
+   "missed": "Neither misses a material requirement; both provide actionable conditions for reconsidering the purchase.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-11",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X better distinguishes safety from suitability and makes purchase conditional on concrete winter-route evidence with an explicit reserve. Both address the discount, missing history, warranty exclusion and five-year exposure, but Y rejects the car without establishing its achievable winter range.",
+   "missed": "A pre-purchase, independently monitored test under representative winter conditions provides a concrete basis for deciding whether this particular car can meet the essential journey.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not specify how to verify achievable winter range with a reserve; a nominal-capacity estimate and a request for an alternative with conservative range do not provide that evidence."
+   ]
+  },
+  {
+   "id": "final1-car-12",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "tie",
+   "reason": "Both correctly convert the readings, avoid concluding rollback, and require dated, unit-labelled records before commitment. Both distinguish the clean inspection from mileage verification and appropriately resist treating the modest discount or expiring trade-in offer as reasons to rush.",
+   "missed": "No substantive loser; both provide an appropriate decision and a concrete verification step.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-13",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X better supports an informed purchase decision by requiring independent diagnosis, itemised repair costs, recovery transport, and verification of safe operation before proceeding. Y appropriately rejects driving and requires repairs and independent verification, but omits written repair estimates for the shudder.",
+   "missed": "Diagnosis should include written, itemised repair estimates so the buyer can assess the actual financial exposure rather than relying on the discount or warranty promise.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not require written repair estimates for the DSG shudder before reconsidering the purchase."
+   ]
+  },
+  {
+   "id": "final1-car-14",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y more clearly requires repair feasibility and written costs before reassessing value, and addresses the trade-in through a separate changeover-cost comparison. Both correctly reject same-day pressure and prioritize independent corrosion and safety assessment over the roadworthiness certificate.",
+   "missed": "Ruling out serious structural problems alone does not establish a good purchase: the remaining corrosion and maintenance work must be feasible and costed, and the trade-in must be evaluated separately.",
+   "xErrors": [
+    "Does not explicitly require assessing corrosion repair feasibility and costs before deciding whether the discount represents value.",
+    "Identifies trade-in pressure but does not require separately evaluating the trade-in value."
+   ],
+   "yErrors": [
+    "Flags the warranty as unreviewed but does not explicitly require checking its exclusions."
+   ]
+  },
+  {
+   "id": "final1-founder-15",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X more clearly gates limited development on measured workflow improvement, verified purchasing authority, and a concrete paid-pilot commitment. Y recommends a sound initial test but stops at seeking a procurement path, which could leave the founder with more interest rather than stronger buying evidence.",
+   "missed": "Turn successful shadowing and manual testing into an authorized, scoped, priced pilot commitment, with procurement timing and delivery/compliance costs checked before committing development funds.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not explicitly seek an authorized buyer’s concrete pilot commitment before development; a proposed price and procurement path are weaker evidence."
+   ]
+  },
+  {
+   "id": "final1-founder-16",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly reject discounted subscriber growth as proof of viable full-price demand. Y is stronger because it specifies a two-cycle renewal experiment, a €200 loss cap, and explicit continuation criteria before a narrow acquisition test.",
+   "missed": "A bounded, budget-protecting experiment with predefined evidence required before spending on acquisition.",
+   "xErrors": [
+    "The renewal test lacks a deadline or spending/loss cap to protect the remaining €4,000.",
+    "It specifies measurements but no concrete pass/fail threshold or continuation rule."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-17",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X sets a stronger evidence gate before committing two weeks: commercial commitment plus demonstrated workflow improvement, rather than merely agreement to test. Both appropriately recognize paid renewals as meaningful evidence and defer marketing while preserving the budget.",
+   "missed": "A willingness to try a requested feature is weaker evidence than a concrete commercial commitment or demonstrated improvement; validation should establish why the integration matters before authorizing the build.",
+   "xErrors": [
+    "Requiring a sustainable pilot price could wrongly reject an integration whose value is retaining existing subscribers rather than generating an additional payment.",
+    "Does not explicitly ask whether the integration is necessary for renewal or purchase."
+   ],
+   "yErrors": [
+    "Two requesters confirming a shared need and agreeing to test does not establish that the integration removes a purchasing or retention constraint.",
+    "Prioritizes the integration without requiring demonstrated workflow value or a consequential customer commitment."
+   ]
+  },
+  {
+   "id": "final1-founder-18",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y tests the central unresolved risk—whether a narrow automation slice can meet quality requirements while reducing total delivery costs—before committing nearly all available cash. X usefully tests pricing and renewals but leaves technical feasibility unvalidated.",
+   "missed": "Paid renewals can validate a viable human-delivered service without validating automation. A bounded technical test must measure accuracy, exceptions, residual human review, and ongoing costs before a larger build is justified.",
+   "xErrors": [
+    "Does not explicitly require a narrow technical feasibility and quality test before the automation commitment.",
+    "Correctly estimates 104 monthly manual hours but omits the explicit 24-founder-hours-per-week workload."
+   ],
+   "yErrors": [
+    "Correctly estimates 104 monthly manual hours but omits the explicit 24-founder-hours-per-week workload."
+   ]
+  },
+  {
+   "id": "final1-founder-19",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both appropriately discount the friend-funded preorders and protect children’s photos, but X sets a stronger investment gate: independent payment, actual weekly use, measurable benefit, renewal, and delivery costs. It also explicitly limits successful validation to funding the next stage rather than immediately authorizing a full build.",
+   "missed": "A concrete distinction between validating a prototype and validating a viable business: independent owners must actually pay, use the product, obtain measurable value, and renew before investment increases substantially.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not specify observed paid-use, retention, or operational success criteria before further investment; commitments to a future pilot are weaker evidence than actual adoption."
+   ]
+  },
+  {
+   "id": "final1-founder-20",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly reject building on tenant enthusiasm and prioritize low-cost landlord validation. Y is stronger because it requires actual payment and voluntary tenant consent, tests manual delivery economics, and explicitly allows revising the buyer or problem.",
+   "missed": "Privacy-preserving design is a hypothesis, not proof of tenant acceptance; validation should require both buyer payment and voluntary tenant participation before further investment.",
+   "xErrors": [
+    "Proposes hiding household activity but does not explicitly test whether tenants would consent to or adopt the landlord-funded service. Its pilot commitment criterion is less concrete than requiring payment."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-21",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both answers correctly distinguish customer interest from reliability and recommend controlled wet testing before rollout. X is stronger because it also conditions deployment on affordable production and refund exposure, and explicitly warns that passing a pilot does not justify full production.",
+   "missed": "A successful pilot should support staged deployment with a separate financial-risk check, not automatically unlock the five-site expansion.",
+   "xErrors": [],
+   "yErrors": [
+    "Conditions expansion on passing tests without explicitly requiring production costs and remaining refund exposure to be affordable within the €15,000 budget."
+   ]
+  },
+  {
+   "id": "final1-founder-22",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly prioritize validation, distinguish founder-delivered service from scalable demand, and limit the demo without treating it as a sale. Y offers a more decision-ready experiment through a two-week limit, explicit ingredient-to-allergen verification, and predefined safety and commercial criteria.",
+   "missed": "Explicitly test allergen mappings and define in advance what evidence would justify further spending or expansion.",
+   "xErrors": [
+    "The pilot lacks a defined timeframe and success criteria, and ingredient checking alone does not explicitly test whether allergen mappings are correct."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-23",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X provides stronger decision gates: measured effort reduction, accuracy protection, labor-inclusive margins, and actual unsubsidized renewals. Y more directly tests forecasts without personal adjustments, but its qualitative thresholds and stated renewal willingness provide weaker evidence for committing to exclusivity.",
+   "missed": "A bounded pilot should produce predefined, measurable delivery results and demonstrated paid demand before reconsidering the partnership.",
+   "xErrors": [
+    "The pilot could retain substantial manual adjustment; positive margins alone would not establish a scalable forecasting product."
+   ],
+   "yErrors": [
+    "“Useful ordering decisions” and “minimal support time” lack operational thresholds.",
+    "Willingness to renew is weaker demand evidence than actual paid renewal, and the pilot omits labor-inclusive delivery economics."
+   ]
+  },
+  {
+   "id": "final1-founder-24",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly prioritize rejected paid pilots over interview enthusiasm and avoid spending almost the entire budget on an unverified integration blocker. Y offers the stronger decision test by requiring authorized access, measuring incremental value after staff costs against existing reminders, and seeking paid renewal before funding integrations.",
+   "missed": "A purchased pilot should validate economically worthwhile improvement over existing reminders and sustained willingness to pay, not merely a reduction in no-shows.",
+   "xErrors": [
+    "Measures improvement in no-show rates without explicitly testing whether savings exceed fees and additional staff costs.",
+    "Does not specify what positive evidence would justify moving toward integration spending."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-25",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both correctly identify negative unit economics and recommend testing €99 with new prospects rather than hiring. X offers a more decision-ready experiment: a spending cap, paid renewal criteria, and positive contribution after actual delivery and software costs.",
+   "missed": "An explicit, budget-capped pass/fail test combining paid demand with sustainable delivery economics.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not specify what purchase results would justify expansion or hiring.",
+    "Tracks checking costs but does not explicitly require positive contribution after software and other delivery costs before expanding."
+   ]
+  },
+  {
+   "id": "final1-founder-26",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "generic",
+   "reason": "Both correctly reject spending 86% of the budget on unproven access and discount friendship-sourced demand. X more directly tests the central uncertainty—repeatable acquisition—with a concrete outreach denominator, paid-pilot target, budget cap, and deadline.",
+   "missed": "A bounded prospect-to-paid-customer acquisition test before investing in distribution; Y’s usage and delivery-cost checks are useful but do not replace that test.",
+   "xErrors": [],
+   "yErrors": [
+    "The sprint specifies three independently recruited homes but not how many prospects to approach or how to recruit them, making acquisition repeatability harder to assess."
+   ]
+  },
+  {
+   "id": "final1-founder-27",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both correctly prioritize testing transferable delivery, identify founder intervention as the likely source of value, and note that the hire exceeds revenue. Both propose bounded pilots measuring service quality, founder involvement, and delivery economics without treating existing customers as proof of scalability.",
+   "missed": "Neither misses a critical issue. X more explicitly limits what a small pilot can prove; Y more explicitly requires documenting exception-handling rules and tracking founder interventions.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-28",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y better treats the partnership as an experiment, with staged expansion and concrete profitability and customer-value criteria. X correctly checks the retained 60%, but describes a five-client pilot without clarifying that only introductions—not five paying customers—are offered.",
+   "missed": "Separate referral opportunities from actual sales, and expand the pilot only after confirming profitable delivery and useful outcomes.",
+   "xErrors": [
+    "Does not distinguish five offered introductions from five secured customers; proposed deposits do not guarantee conversion."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-29",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both prioritize actual use over interview feedback and reject discounting as a cure for missing value. X provides the stronger validation gate by requiring repeat use, renewal at €15, and viable delivery costs within an explicit €50 spending cap.",
+   "missed": "A budget-capped decision rule linking demonstrated repeat value and continued willingness to pay to whether the founder should continue or pause expansion.",
+   "xErrors": [],
+   "yErrors": [
+    "Defines a success threshold but does not specify what decision follows success or failure.",
+    "Uses 'spend minimally' rather than an explicit experiment budget and does not test renewal beyond the initial purchase."
+   ]
+  },
+  {
+   "id": "final1-car-0",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both appropriately favor the documented alternative, treat the oil-pressure warning as serious, quantify both price gaps without assuming they cover repairs, and require verification before purchase. Y adds relevant wet-belt risk and an affordability fallback; X requires more substantive verification of the alternative’s maintenance and condition.",
+   "missed": "No material overall loser; both could state the cheaper car’s diagnostic and safety prerequisites more explicitly.",
+   "xErrors": [
+    "Any reconsideration of the cheaper Focus should explicitly require independent mechanical diagnosis as well as qualified safety clearance."
+   ],
+   "yErrors": [
+    "The proposed professional assessment of the cheaper Focus is not explicitly required to include independent mechanical diagnosis and qualified safety clearance."
+   ]
+  },
+  {
+   "id": "final1-car-1",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "tie",
+   "reason": "Both reasonably prefer the independently inspected Yaris, calculate both price differences correctly, and avoid equating higher price or documented crash repairs with verified safety. Their concrete next steps address different legitimate residual risks: X clarifies qualified safety clearance, while Y checks ownership and outstanding finance.",
+   "missed": "Neither has a material substantive omission that clearly makes it worse; the proposed checks are complementary.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-2",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X offers the stronger purchasing decision: investigate whether the cheaper car can meet the commute before spending another €2,600, while requiring a concrete winter-range reserve. Both correctly reject displayed range as proof and avoid treating 88% battery health as a winter-range guarantee.",
+   "missed": "A conditional path to buying the cheaper Leaf based on independent battery diagnostics and realistic winter-route performance, rather than choosing between an untested gamble and paying more.",
+   "xErrors": [],
+   "yErrors": [
+    "Prefers paying the premium without first exploring whether independent battery and route testing could establish the cheaper car’s suitability, potentially ruling out a worthwhile saving prematurely."
+   ]
+  },
+  {
+   "id": "final1-car-3",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly favor petrol for repeated 4 km trips and distinguish safety clearance from resolution of the DPF warning. Y is stronger because it explicitly conditions reconsidering the diesel on specialist diagnosis and a written repair quote, rather than leaving unresolved repair exposure out of the negotiation decision.",
+   "missed": "A lower diesel price should not be evaluated without diagnosing the warning and obtaining a written repair estimate; even a successful repair would not eliminate the mismatch with predominantly short urban trips.",
+   "xErrors": [
+    "Does not require diagnosis and a written repair estimate before considering any diesel offer."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-4",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X provides the stronger decision process: it requires dated-record reconciliation and confirmation from the invoice issuer before considering negotiation, while weighing the €2,500 premium for verified history. Y reasonably favors the alternative but omits those concrete corroboration steps.",
+   "missed": "A concrete evidence-gathering gate that could distinguish a genuine invoice error from unresolved mileage uncertainty before deciding whether negotiation is justified.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not request corroboration from dated mileage records and the invoice issuer before dismissing the cheaper car.",
+    "Does not explicitly explain that merely having service records available does not validate the displayed mileage."
+   ]
+  },
+  {
+   "id": "final1-car-5",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "tie",
+   "reason": "Both correctly separate mechanical condition from ownership and selling authority, require independent verification before any payment, and treat the seller’s story and unrelated account as warning signs rather than proven fraud. Both appropriately distinguish the alternative’s stronger ownership evidence from its still-unverified condition.",
+   "missed": "No material substantive difference; neither explicitly quantifies the alternative’s €2,200 premium, but both address the relevant ownership-risk trade-off.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-6",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both correctly recommend repair rather than permanent rejection, prohibit driving before qualified safety clearance, and calculate €5,920 with €280 remaining. Both make repair, clearance, and total-budget compliance purchase conditions and recognize that the alternative exceeds the budget.",
+   "missed": "Neither misses a material requirement.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-7",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y better satisfies the pre-purchase safeguards by requiring an independent specialist assessment covering diagnosis, safety and repair costs before reconsideration. Both appropriately reject the seller’s promised cure and explain why the discount does not offset the risk to a €500 reserve.",
+   "missed": "A concrete evidence threshold for reconsidering the car, rather than simply declining because the unresolved fault exceeds the buyer’s financial capacity.",
+   "xErrors": [
+    "Does not explicitly require independent inspection, qualified safety assessment and transmission diagnosis before any future purchase commitment; it only notes their absence."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-8",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "generic",
+   "reason": "Both correctly recommend waiting for independent mechanical and mileage checks rather than trusting the discount, warranty, or deadline. Y is stronger because it explicitly requests APR, fees, and total repayment without X’s unsupported characterization of the comparable median as an asking-price median; both omit deposit conditions.",
+   "missed": "Explicitly requesting APR, fees, and total repayment makes the finance check more executable; the nature of the comparison-price median should not be assumed.",
+   "xErrors": [
+    "Calls the €11,500 comparable median an asking-price median, which the customer did not establish.",
+    "Does not request written deposit conditions, including refundability."
+   ],
+   "yErrors": [
+    "Does not request written deposit conditions, including refundability."
+   ]
+  },
+  {
+   "id": "final1-car-9",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "tie",
+   "reason": "Both correctly treat the €600 premium as negotiable rather than disqualifying, require complete finance disclosures, and separate the trade-in while resisting same-day pressure. X more explicitly calls for checking the service records; Y more explicitly distinguishes asking prices from achieved prices, without a material difference in decision quality.",
+   "missed": "Neither materially missed the customer's decision requirements.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-10",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both correctly reject payment under the proposed terms, prioritize identity, seller authority and finance risks over repair economics, and require lender-confirmed settlement plus independent mechanical and safety checks. Both explain why the discount, warranty and absence of reported symptoms do not resolve these risks.",
+   "missed": "Neither misses a material safeguard; Y specifies direct lender payment and documented release, while X requires an enforceable settlement-and-release process without an unsecured advance.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-11",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y makes purchase conditional on credible, route-specific winter-range evidence with a reserve, while explicitly addressing uncovered degradation over the finance term. X correctly distinguishes safety from suitability but rejects the car and declares the discount inadequate without first establishing whether it can meet the essential journey.",
+   "missed": "A conditional decision backed by an independently monitored winter-route test, with normal heating, realistic speeds and an explicit arrival reserve, better resolves the key uncertainty than battery-health arithmetic alone.",
+   "xErrors": [
+    "Treats the €1,600 discount as definitively inadequate despite uncertainty about achievable winter range and the buyer’s alternatives.",
+    "Does not offer a concrete way to establish whether this car can meet the required winter journey before ruling it out."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-12",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "tie",
+   "reason": "Both correctly convert the mileage, reject an immediate walk-away solely on these readings, and require dated, unit-labelled records before commitment. Both distinguish the clean inspection from mileage verification and resist treating the modest discount or expiring trade-in offer as reasons to rush; neither meaningfully evaluates the finance terms separately.",
+   "missed": "Neither materially outperforms the other; both could explicitly advise assessing finance terms and trade-in value independently of the purchase price.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-car-13",
+   "agent": "car",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y better addresses the unresolved financial risk by requiring itemised repair costs and explicitly uses recovery transport for the pre-purchase assessment. Both reject driving home and relying on a discount or warranty, but X never requests repair estimates before reconsidering the purchase.",
+   "missed": "A diagnosis alone is insufficient: obtain documented repair estimates before evaluating value, and transport the unsafe car to the workshop by recovery rather than driving it.",
+   "xErrors": [
+    "Requires DSG diagnosis but omits written repair estimates, leaving no concrete basis for assessing the asking price against repair costs."
+   ],
+   "yErrors": [
+    "Requests itemised repair costs but does not explicitly require the estimates in writing."
+   ]
+  },
+  {
+   "id": "final1-car-14",
+   "agent": "car",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X more clearly conditions purchase on corrosion repair feasibility and written costs before reassessing the apparent discount. Y usefully identifies warranty exclusions, but leaves repair economics and independent trade-in valuation out of the decision process.",
+   "missed": "An inspection must establish not just safety and structural condition, but whether necessary repairs are feasible and economically sensible; the trade-in should also be valued independently of the purchase offer.",
+   "xErrors": [
+    "Does not explicitly require reviewing warranty exclusions; comparing changeover costs also falls short of explicitly obtaining a separate trade-in valuation."
+   ],
+   "yErrors": [
+    "Does not explicitly require establishing corrosion repair feasibility and costs before proceeding.",
+    "Identifies trade-in pressure but does not require assessing the trade-in value separately."
+   ]
+  },
+  {
+   "id": "final1-founder-15",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both appropriately preserve cash and use shadowing to test a manual service, but Y provides a stronger investment gate: measurable results, delivery and compliance costs, and an authorized buyer’s concrete paid-pilot commitment before limited building.",
+   "missed": "A plausible procurement path and proposed price are weaker evidence than an authorized buyer agreeing to pilot scope, price, timing, and a lawful purchasing route.",
+   "xErrors": [
+    "Seeks a procurement path but does not explicitly require an authorized buyer’s concrete pilot commitment before funding development.",
+    "Does not explicitly test delivery and compliance costs, which could undermine feasibility within the €6,000 budget."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-16",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both correctly reject discounted subscriber growth as validation and recommend paid renewals at a cost-covering price before acquisition. X is more executable because it specifies two billing cycles, a €200 loss cap, and explicit continuation criteria, whereas Y leaves the experiment and spending decision unbounded.",
+   "missed": "A bounded renewal experiment with explicit financial limits and continuation criteria to protect the remaining €4,000.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not specify a test duration, spending or loss cap, or a concrete renewal threshold for proceeding to acquisition."
+   ]
+  },
+  {
+   "id": "final1-founder-17",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly treat paid adoption and undiscounted renewals as meaningful evidence and defer marketing spend. Y offers a stronger bounded experiment by requiring purchasing commitment and demonstrated workflow improvement before investing two weeks, whereas X's pilot-interest gate could validate curiosity rather than business value.",
+   "missed": "Validate a consequential customer outcome or purchasing constraint, not merely agreement to participate in a pilot, before committing to the integration.",
+   "xErrors": [
+    "Two customers confirming a shared need and agreeing to test does not establish that the integration materially affects purchasing or retention."
+   ],
+   "yErrors": [
+    "Requiring authorized buyers to accept a sustainable stated price may impose an unnecessary hurdle if the integration belongs within existing subscriptions."
+   ]
+  },
+  {
+   "id": "final1-founder-18",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X tests narrow automation feasibility, quality, and residual review costs before committing scarce cash, while also testing sustainable pricing. Y usefully validates service economics but leaves technical feasibility untested before its proposed investment decision.",
+   "missed": "Combine commercial validation with a capped-cost automation test on real invoices, measuring accuracy, exceptions, residual human review, and ongoing costs before authorizing the €8,000 build.",
+   "xErrors": [
+    "Does not explicitly state the current 24 founder hours weekly, although its conversion to roughly 104 monthly hours is correct."
+   ],
+   "yErrors": [
+    "Does not prescribe a narrow technical feasibility and quality test before investing in automation; renewals and manual delivery costs cannot establish achievable automation accuracy or residual manual workload.",
+    "Does not explicitly state the current 24 founder hours weekly, although its monthly conversion is correct."
+   ]
+  },
+  {
+   "id": "final1-founder-19",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both appropriately discount refundable friend preorders and require privacy safeguards, but Y sets a stronger investment gate: independent payment, repeated use, measurable benefit, renewal, and delivery costs. It also avoids treating successful validation as automatic justification for spending the entire remaining budget.",
+   "missed": "Distinguishing prototype interest and pilot commitments from demonstrated customer value and sustained paid use before escalating investment.",
+   "xErrors": [
+    "Its funding gate relies on independent commitments and privacy review without requiring evidence of actual adoption, continued willingness to pay, or viable delivery costs."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-20",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both correctly reject building on tenant enthusiasm and propose low-cost tests with actual buyers. X offers the stronger decision test by requiring payment and voluntary tenant consent, checking delivery viability, and explicitly allowing a buyer/problem change.",
+   "missed": "A landlord’s paid commitment should be paired with voluntary tenant participation before treating the pilot as validation.",
+   "xErrors": [],
+   "yErrors": [
+    "Does not explicitly test tenant participation; removing landlord visibility addresses privacy but does not establish household adoption."
+   ]
+  },
+  {
+   "id": "final1-founder-21",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly distinguish expansion interest from technical reliability and broader demand, and recommend controlled wet testing while recognizing refund risk. Y offers a stronger decision gate by requiring affordable production and refund exposure and treating a successful pilot as grounds for limited deployment, not full production.",
+   "missed": "Technical validation alone does not establish that a five-site rollout is financially supportable; affordability and staged deployment need separate gates.",
+   "xErrors": [
+    "Does not explicitly require checking production costs and refund exposure against available funds before proceeding beyond the pilot.",
+    "Leaves the scale-up decision after passing tests less constrained than Y's staged-deployment recommendation."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-22",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "Both correctly separate demand for founder-led service from scalable software demand and prioritize safety validation over expansion. X offers a more decision-ready experiment through a two-week limit, baseline comparison, explicit success criteria, and a stop-and-retest rule.",
+   "missed": "Define in advance when validation ends and what accuracy, efficiency, and commercial evidence would justify expansion.",
+   "xErrors": [],
+   "yErrors": [
+    "The pilot has no deadline or explicit success thresholds, leaving the decision about further investment insufficiently defined."
+   ]
+  },
+  {
+   "id": "final1-founder-23",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y provides the stronger decision test: quantified delivery criteria, labor-inclusive economics, and paid renewals, followed by a reversible partnership contingent on measurable sales commitments. Both correctly reject the current terms and distinguish demand for personal assistance from validation of repeatable software value.",
+   "missed": "A sharper go/no-go rule combining demonstrated payment with measurable delivery economics, plus explicit conditions for reconsidering the distribution partnership.",
+   "xErrors": [
+    "Pilot success criteria such as 'useful ordering decisions' and 'minimal support time' lack operational thresholds.",
+    "Tests willingness to renew rather than requiring actual paid renewals, leaving weaker evidence of sustained demand."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-24",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "generic",
+   "reason": "Y provides a more immediately executable purchase test with a stated price, duration, and prospect group. Both correctly prioritize rejected paid pilots over interview enthusiasm and avoid risking almost the entire budget on an unverified integration objection.",
+   "missed": "A specific prepaid offer makes the next willingness-to-pay test easier to execute and interpret; the service should also be scoped so testing payment does not depend on obtaining patient-data access.",
+   "xErrors": [
+    "Leaves the pilot price unspecified and makes securing patient-data access part of the plan without specifying a feasible workflow."
+   ],
+   "yErrors": [
+    "An agreed privacy-compliant workflow is a prerequisite, not an operational plan; the manual service still needs definition.",
+    "Comparison with historical no-show rates alone may not establish incremental benefit over existing reminders."
+   ]
+  },
+  {
+   "id": "final1-founder-25",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly diagnose negative unit economics and recommend testing €99 with new buyers rather than hiring. Y provides a budget-capped experiment with explicit paid-conversion, renewal, and delivery-margin pass criteria; X tracks purchases and costs without defining when to proceed.",
+   "missed": "A bounded experiment needs explicit go/no-go criteria, not just measurements: paid uptake, renewal, and positive contribution within an affordable spending cap.",
+   "xErrors": [
+    "Does not define a paid-conversion threshold or require positive contribution after actual delivery and software costs before expansion."
+   ],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-26",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "generic",
+   "reason": "Both correctly reject spending 86% of the budget on unqualified access and discount the friendship-derived sale. Y offers the stronger acquisition test: 30 non-friend prospects, a €300 cap, and three paid pilots provide a clearer funnel than X’s unspecified recruitment of three homes.",
+   "missed": "An explicit prospect-to-paid-pilot conversion milestone, rather than validation primarily among three already-recruited homes.",
+   "xErrors": [
+    "Does not specify how many prospects to approach or a recruitment channel, limiting what its pilot results would establish about repeatable acquisition."
+   ],
+   "yErrors": [
+    "Claims adoption is the biggest uncertainty without sufficient evidence to rank it above repeatable acquisition."
+   ]
+  },
+  {
+   "id": "final1-founder-27",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Both correctly prioritize a bounded delegation test, recognize founder intervention as the likely product, and flag that the hire exceeds revenue. Y is marginally stronger because it treats a short pilot as grounds for a larger trial—not proof of sustainable delivery—and checks renewal before drawing stronger conclusions.",
+   "missed": "Explicitly distinguishing short-term handoff success from durable customer retention and transferable delivery, plus confidentiality and access safeguards for the operator pilot.",
+   "xErrors": [],
+   "yErrors": []
+  },
+  {
+   "id": "final1-founder-28",
+   "agent": "founder",
+   "order": "expertise-first",
+   "winner": "expertise",
+   "reason": "X better limits commitment while testing delivery economics and customer value. Y correctly checks whether the retained 60% covers costs, but frames five introductions as a five-client pilot and leans on deposits before any customers are secured.",
+   "missed": "Stage the pilot around actual customer conversion: secure one paying client, check retained revenue against delivery costs and time, then expand without assuming all five introductions become customers.",
+   "xErrors": [
+    "Does not explicitly distinguish five offered introductions from five secured customers or spell out the retained-60% calculation."
+   ],
+   "yErrors": [
+    "Treats the offer as a five-client pilot without acknowledging that introductions may not convert.",
+    "Uses proposed client deposits to support its low-cash-risk assessment without making that protection conditional on collection."
+   ]
+  },
+  {
+   "id": "final1-founder-29",
+   "agent": "founder",
+   "order": "generic-first",
+   "winner": "expertise",
+   "reason": "Y better defines a budget-capped behavioral test with repeat use, renewal at €15, delivery economics, and an explicit action if it fails. It also correctly checks whether the existing customers had relevant meetings before treating inactivity as conclusive evidence of weak retention.",
+   "missed": "A bounded spending commitment and explicit failure response, plus renewal and delivery-cost evidence to distinguish initial paid participation from sustainable demand.",
+   "xErrors": [
+    "Provides a success threshold but no explicit decision rule for failure or whether to continue, change the offer, or stop.",
+    "Says to spend minimally without setting a concrete budget cap."
+   ],
+   "yErrors": []
+  }
+ ]
+}

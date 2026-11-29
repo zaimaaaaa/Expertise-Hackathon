@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {seedDb} from '../lib/seed.mjs';
+import {createApp,loadDotEnv} from '../server.mjs';
+const runDir=fs.mkdtempSync(path.join(os.tmpdir(),'expertise-presentation-'));
+const fixture=JSON.parse(fs.readFileSync(new URL('../evidence/desks.json',import.meta.url)));
+const db=seedDb();
+for(const k of ['users','agents','resources','consents'])db[k].push(...fixture[k]);
+Object.assign(db.questionnaires,fixture.questionnaires);
+fs.writeFileSync(path.join(runDir,'db.json'),JSON.stringify(db));
+loadDotEnv();
+const {server}=await createApp({dataDir:runDir});
+server.listen(Number(process.env.PORT||3000),'127.0.0.1',()=>console.log('Synthetic demonstration at http://localhost:'+server.address().port));

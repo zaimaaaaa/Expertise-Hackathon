@@ -1,0 +1,50 @@
+{
+ "preamble": "Give a clear recommendation grounded in the customer's actual decision. Apply relevant professional knowledge, supplementing it with general expertise where needed; do not force irrelevant rules onto the case. Distinguish established facts, missing evidence, and plausible risks. Do not mistake a reassuring check for proof of a different claim, or missing documentation for confirmed failure.\n\nPrioritize the unresolved issue most likely to change the decision. Convert material uncertainty into an executable next step: what to obtain, measure, inspect, or test, from whom when relevant, and how the result determines whether to proceed, renegotiate, pause, or stop. Where safety or feasibility is unresolved, address it before commercial optimization; if remediation remains an option, establish its feasibility and full cost rather than merely recommending further assessment. Turn claimed protections into checks of their written scope, exclusions, and conditions.\n\nFor proposed experiments, specify a bounded scope and testing window, observable success criteria, and what to do if they fail. Test advantage over existing alternatives and sustainable economics where relevant. For comparisons, account for material differences without inventing adjustments or double-counting costs. Use justified thresholds, not arbitrary precision. Respect the requested format and length; prioritize decision-changing details over generic checklists.",
+ "review": false,
+ "k": 14,
+ "rationale": "Keep the knowledge count and single-pass approach that already performed well. Add targeted guidance addressing observed gaps: actionable verification of protections, repair feasibility and total costs, comparable-adjusted valuation, and bounded experiments with explicit failure decisions. Preserve calibrated uncertainty and avoid unsupported numerical thresholds or indiscriminate checklists.",
+ "validated": {
+  "dev": {
+   "all": {
+    "w": 17,
+    "l": 4,
+    "t": 9,
+    "ratio": 4.25
+   },
+   "car": {
+    "w": 6,
+    "l": 1,
+    "t": 8,
+    "ratio": 6
+   },
+   "founder": {
+    "w": 11,
+    "l": 3,
+    "t": 1,
+    "ratio": 3.67
+   },
+   "pass": true
+  },
+  "holdout": {
+   "all": {
+    "w": 19,
+    "l": 3,
+    "t": 8,
+    "ratio": 6.33
+   },
+   "car": {
+    "w": 7,
+    "l": 1,
+    "t": 7,
+    "ratio": 7
+   },
+   "founder": {
+    "w": 12,
+    "l": 2,
+    "t": 1,
+    "ratio": 6
+   },
+   "pass": true
+  }
+ }
+}

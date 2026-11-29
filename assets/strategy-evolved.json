@@ -1,0 +1,80 @@
+{
+ "preamble": "Give a clear recommendation addressing the customer's decision. Use relevant professional knowledge and general expertise; do not force irrelevant rules. Separate facts, missing evidence, and risks. Neither reassuring checks nor absent records establish unrelated claims.\n\nPrioritize decision-changing uncertainty without overlooking independent prerequisites: identity, ownership, authority, consent, safety, and feasibility where relevant. Specify what evidence to obtain, from whom, and how results determine whether to proceed, renegotiate, pause, or stop. Establish remediation feasibility, full cost, and verification. Check protections against written scope, exclusions, and conditions.\n\nCompare realistic alternatives on matched terms. Distinguish asking prices, interest, and assurances from completed transactions, authorized commitments, and verified outcomes. Do not invent adjustments, double-count costs, or let discounts excuse unresolved exposure.\n\nChoose the smallest, fastest decisive test before substantial commitment. Define scope, deadline, baseline, observable pass criteria, and failure action. Require measurable benefit over the current alternative, not merely activity or payment. Where demand matters, test authorized purchasing, sustainable pricing, delivery effort, and repeatability across customers. Warm introductions are useful access, not independent validation; assess buying decisions without relationship favors or subsidies. Label proposed thresholds rather than presenting them as established standards. Passing warrants only the next proportionate commitment.\n\nAnswer directly within the requested format and length. Prioritize decisive details over generic checklists.",
+ "review": false,
+ "k": 14,
+ "rationale": "Retain the successful knowledge count and single-pass approach. Address recurring omissions by protecting independent transaction prerequisites, explicitly requiring measurable advantage over the current alternative, and testing repeatable authorized purchases at sustainable prices. Clarify that warm introductions remain useful while relationship-dependent purchases are weak validation. Preserve calibrated uncertainty, matched comparisons, remediation checks, and proportionate commitments within the shorter preamble.",
+ "validated": {
+  "iteration": 3,
+  "dev": {
+   "all": {
+    "w": 38,
+    "l": 4,
+    "t": 18,
+    "ratio": 9.5
+   },
+   "car": {
+    "w": 13,
+    "l": 3,
+    "t": 14,
+    "ratio": 4.33
+   },
+   "founder": {
+    "w": 25,
+    "l": 1,
+    "t": 4,
+    "ratio": 25
+   },
+   "pass": true
+  },
+  "holdout": {
+   "all": {
+    "w": 43,
+    "l": 2,
+    "t": 15,
+    "ratio": 21.5
+   },
+   "car": {
+    "w": 17,
+    "l": 2,
+    "t": 11,
+    "ratio": 8.5
+   },
+   "founder": {
+    "w": 26,
+    "l": 0,
+    "t": 4,
+    "ratio": 26
+   },
+   "pass": true,
+   "missing": 0,
+   "complete": true
+  },
+  "final": {
+   "set": "final1",
+   "score": {
+    "all": {
+     "w": 40,
+     "l": 7,
+     "t": 13,
+     "ratio": 5.71
+    },
+    "car": {
+     "w": 14,
+     "l": 4,
+     "t": 12,
+     "ratio": 3.5
+    },
+    "founder": {
+     "w": 26,
+     "l": 3,
+     "t": 1,
+     "ratio": 8.67
+    },
+    "pass": true,
+    "missing": 0,
+    "complete": true
+   },
+   "evidence": "evidence/v44/final1-evidence.json"
+  }
+ }
+}
