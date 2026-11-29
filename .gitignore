@@ -1,0 +1,11 @@
+node_modules/
+data/
+.env
+.tmp*/
+*.zip
+*.log
+
+.env.*
+!.env.example
+*.pem
+*.key
