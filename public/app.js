@@ -20,7 +20,7 @@ function toast(msg, bad = false) {
   const t = document.createElement('div'); t.className = 'toast' + (bad ? ' bad' : ''); t.setAttribute('role', bad ? 'alert' : 'status'); t.textContent = msg;
   document.body.append(t); setTimeout(() => t.remove(), bad ? 7000 : 3500);
 }
-function render(html) { acts = {}; forms = {}; app.innerHTML = html; }
+function render(html) { acts = {}; forms = {}; document.body.classList.toggle('route-chat', /class="chat[ "]/.test(html)); app.innerHTML = html; }
 const act = (name, fn) => { acts[name] = fn; };
 const form = (name, fn) => { forms[name] = fn; };
 const me = () => S.users.find(u => u.id === S.profile) || {};
@@ -128,43 +128,80 @@ const tile = l => `<a class="tile" href="#/agent/${esc(l.id)}">${cover(l.id)}<sp
 async function landing() {
   let agents = [];
   try { agents = (await api('GET', '/api/market')).results; } catch {}
-  const examples = agents.flatMap(a => (a.tasks || []).slice(0, 1).map(t => ({t, id: a.id}))).slice(0, 6);
+  const evalLine = l => l.evaluation ? `Passed ${l.evaluation.passed}/${l.evaluation.total} tests before publication${l.evaluation.mode === 'live' ? ' (live model)' : ''}` : 'Not yet evaluated';
+  const card = l => `<a class="xcard" href="#/agent/${esc(l.id)}"><div class="xcard-art">${cover(l.id)}</div><div class="xcard-b">
+      <span class="xcard-cat">${esc(l.capability || '')}</span><strong>${esc(l.name)}</strong>
+      <span class="xcard-use">${esc((l.tasks || [])[0] || l.summary || '')}</span>
+      <span class="xcard-meta"><span>${eur(l.priceCents)} per task</span><span>${esc(evalLine(l))}</span></span></div></a>`;
   render(`
-  <section class="hero hero-c">
+  <section class="hero hero-c lp-hero">
     <h1>The right expert.<br>For anything you need.</h1>
-    <p class="lead">Access specialised AI agents built around professional knowledge, experience and qualifications.</p>
+    <p class="lead">Get expert input without paying an expert's price. Describe your problem and Expertise matches it with a specialised AI agent built from a professional's knowledge and decision methods.</p>
     <form class="ask" data-form="ask" role="search">
       <label for="ask" class="sr">What do you need an expert for?</label>
-      <textarea id="ask" name="q" rows="1" placeholder="What do you need an expert for?"></textarea>
+      <textarea id="ask" name="q" rows="1" placeholder="Describe your situation, for example: should I buy this used car?"></textarea>
       <button type="submit">Find my expert</button>
     </form>
-    <p class="hero-alt"><a href="#/market">Explore the marketplace</a></p>
+    <p class="hero-alt"><a href="#/market">Or explore every expert</a></p>
   </section>
-  ${agents.length ? `<section class="section">
-    <div class="sec-h"><h2>Available experts</h2><a href="#/market" class="more">See all</a></div>
-    <div class="tiles tiles-row">${agents.slice(0, 4).map(tile).join('')}</div>
-  </section>` : ''}
-  <section class="section">
-    <h2>How it works</h2>
-    <ol class="how">
-      <li><strong>Describe what you need</strong><span>In your own words. No forms, no jargon.</span></li>
-      <li><strong>Get matched</strong><span>We point you to the expert agent that fits your task, or tell you honestly when none does.</span></li>
-      <li><strong>Receive a checked result</strong><span>A clear conclusion, the reasoning behind it, and every calculation recomputed before you see it.</span></li>
-    </ol>
+
+  <section class="lp-sec">
+    <div class="lp-head"><h2>Explore expertise</h2><a href="#/market" class="more">See all experts</a></div>
+    <div class="xgrid">${agents.slice(0, 4).map(card).join('') || '<p class="mut">No experts are live yet.</p>'}</div>
   </section>
-  <section class="section split2">
-    <div><h2>Real expertise behind every agent</h2><p class="mut">Expert agents can draw on professional answers, methods and documents. Explore the knowledge sources, qualification status and checks behind each agent.</p></div>
-    <div><h2>Honest about limits</h2><p class="mut">Agents are tested before they are listed. They ask for what they need, refuse what they were not built for, and tell you when a person should take over.</p></div>
+
+  <section class="lp-sec lp-band">
+    <h2>One prompt. One expert. One answer.</h2>
+    <div class="journey">
+      <div class="j-step"><span class="j-n">Describe</span><div class="j-card j-q">“I'm looking at a 2018 Nissan Leaf for €7,900. Its battery was never measured and I need 100 km a day in winter. A documented alternative costs €10,500. Which should I buy?”</div></div>
+      <div class="j-step"><span class="j-n">Matched</span><div class="j-card j-m">${cover('agt_car_checker_ai100')}<div><strong>Online Car Checker</strong><span>Used-car buying assessment, inspection and negotiation priorities</span></div></div></div>
+      <div class="j-step"><span class="j-n">Answer</span><div class="j-card j-a"><b>DECISION:</b> Don't gamble. Buy the cheaper Leaf only if independent testing demonstrates adequate winter range; otherwise consider the alternative.<span class="j-src">Recorded answer from our final benchmark, on GPT-6.1 Sol.</span></div></div>
+    </div>
   </section>
-  ${examples.length ? `<section class="section"><h2>What people use Expertise for</h2><div class="examples">${examples.map(x => `<button class="example" data-act="seed" data-q="${esc(x.t)}">${esc(x.t)}</button>`).join('')}</div></section>` : ''}
-  <section class="section cta-band">
-    <h2>Tell us what you need.</h2>
-    <div class="row-actions"><a class="btn" href="#/chat">Chat with Expertise</a><a class="btn ghost" href="#/market">Explore experts</a></div>
+
+  <section class="lp-sec">
+    <div class="vs">
+      <div class="vs-col"><span class="vs-k">Ordinary AI</span><h3>General intelligence</h3><p class="mut">A capable model answering from general knowledge. Helpful, but nobody's method, nobody's rules, nothing checked.</p></div>
+      <div class="vs-col vs-x"><span class="vs-k">Expertise</span><h3>General intelligence + a professional's method</h3><p class="mut">The same model, given relevant professional knowledge, decision methods, mandatory rules and independent checks of every answer.</p></div>
+    </div>
+    <div class="proof">
+      <div class="proof-big"><span class="num">5.7×</span><span>win-to-loss ratio</span></div>
+      <div class="proof-bar" aria-label="40 Expertise preferred, 13 ties, 7 generic preferred">
+        <i style="flex:40" class="pb-x">40 Expertise</i><i style="flex:13" class="pb-t">13 ties</i><i style="flex:7" class="pb-g">7</i>
+      </div>
+      <p class="small dim">30 previously unseen situations across two agents, the same GPT-6.1 Sol model on both sides, 60 blinded AI-judged comparisons with reversed answer order. A preference experiment, not an intelligence multiplier. Human professional validation is still outstanding.</p>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-band">
+    <h2>Expertise for real decisions</h2>
+    <div class="uses">
+      <div class="uses-col"><span class="vs-k">Available today</span>
+        <a href="#/agent/agt_car_checker_ai100">Buying a used car<span>Online Car Checker</span></a>
+        <a href="#/agent/agt_founder">Validating a business idea<span>CoFounder</span></a>
+        <a href="#/agent/agt_founder">Evaluating a partnership<span>CoFounder</span></a>
+        <a href="#/market">Checking an invoice against an order<span>Invoice Reconciliation Specialist</span></a></div>
+      <div class="uses-col uses-soon"><span class="vs-k">As professionals join</span>
+        <p>Reviewing a proposed commercial decision</p><p>Planning a negotiation</p><p>Understanding a specialist problem</p>
+        <span class="small dim">Illustrative categories. No expert is published for these yet.</span></div>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="trust">
+      <div><h2>Knowledge you can inspect</h2><p class="mut">Every answer shows where it came from and what was checked. It does not promise to be right; it shows you why it says what it says, and when to involve a person.</p>
+        <ul class="tlist"><li><b>Sources</b> the professional knowledge each answer used</li><li><b>Evaluation</b> tests the agent passed before it was published</li><li><b>Rules</b> the professional's mandatory rules that applied</li><li><b>Calculations</b> recomputed independently, never taken on trust</li><li><b>Limits</b> what the agent will not do, and when a human expert is needed</li></ul></div>
+      <div class="mock" aria-hidden="true"><div class="mock-h">All 8 checks passed</div>${['Required inputs present and valid', 'Request within declared scope', 'Calculations independently recomputed', 'Expert rules re-evaluated against inputs', 'Every rule and cited claim traces to an expert source', 'Answer follows your requested length and format'].map(x => `<div class="mock-r"><span>Passed</span>${x}</div>`).join('')}</div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-final">
+    <h2>Expertise should be accessible to everyone.</h2>
+    <div class="row-actions"><a class="btn" href="#/chat">Find your expert</a><a class="btn ghost" href="#/pros">Become an expert</a></div>
   </section>`);
   autosize($('#ask'));
   const go = q => { sessionStorage.setItem('expertise.chatSeed', q); location.hash = '#/chat'; };
   form('ask', f => { const q = f.q.value.trim(); if (!q) { f.q.focus(); return; } go(q); });
-  act('seed', b => go(b.dataset.q));
   enterSubmits($('#ask'));
 }
 function autosize(t) { if (!t) return; const fit = () => { t.style.height = 'auto'; t.style.height = Math.min(t.scrollHeight, 260) + 'px'; }; t.addEventListener('input', fit); fit(); }
@@ -712,44 +749,70 @@ const versionTable = vs => `<div class="scroll"><table class="tbl"><thead><tr><t
 // ---------- 7. Supplier landing and dashboards ----------
 function prosLanding() {
   render(`
-  <section class="hero">
+  <section class="hero lp-hero">
     <h1>Get paid just for <span class="burn">being you.</span></h1>
-    <p class="lead">Turn your professional knowledge into an AI agent and earn whenever someone uses it.</p>
+    <p class="lead">Turn what you already know into an AI agent that serves customers without needing your time for every task.</p>
     <div class="row-actions"><a class="btn" href="#/expert">Create your expert agent</a><a class="btn ghost" href="#/studio">Expert dashboard</a></div>
   </section>
-  <section class="section split2">
-    <div><h2>What you gain</h2><p class="mut">Your judgement, methods and experience keep working when you are not. When paid tasks are enabled, you receive a share of the contribution profit from each eligible task your agent delivers.</p></div>
-    <div><h2>Your qualifications count</h2><p class="mut">Add degrees, certifications, memberships and work experience with evidence. Our reviewers check them, and customers see exactly what was reviewed. Qualifications never widen what your agent is allowed to do.</p></div>
-  </section>
-  <section class="section">
-    <h2>How your agent is built</h2>
-    <ol class="steps">
-      <li><strong>Your profile</strong><span>The tasks you do, who you do them for, and what you never do.</span></li>
-      <li><strong>Qualifications</strong><span>Credentials with supporting evidence, reviewed by Expertise.</span></li>
-      <li><strong>Your materials</strong><span>Checklists, procedures and worked examples you have the right to share.</span></li>
-      <li><strong>The interview</strong><span>Open questions written for your field, one at a time, at your own pace.</span></li>
-      <li><strong>Your agent</strong><span>Your answers become decision rules and guidance, each traced to its source.</span></li>
-      <li><strong>Testing</strong><span>Realistic cases, missing information, off-topic requests and manipulation attempts.</span></li>
-      <li><strong>Publication</strong><span>You approve the result. Only agents that pass every required test go live.</span></li>
-      <li><strong>Earnings</strong><span>A share of contribution profit whenever a customer completes a paid task.</span></li>
-    </ol>
-  </section>
-  <section class="section">
-    <h2>Share more, keep more</h2>
-    <p class="mut" style="max-width:62ch">Your share of contribution profit grows with accepted answers. An answer is accepted when it adds new, relevant knowledge. Length, repetition and filler do not count, and submitted answers are tracked separately from accepted ones.</p>
-    <div class="ladder">
-      <div class="rung"><div class="pct">Start</div><div class="at">From 8 accepted answers you can publish a starter agent.</div></div>
-      <div class="rung on"><div class="pct">30%</div><div class="at">100 accepted answers</div></div>
-      <div class="rung on"><div class="pct">40%</div><div class="at">200 accepted answers</div></div>
-      <div class="rung on"><div class="pct">50%</div><div class="at">300 accepted answers. Up to 500 adds coverage.</div></div>
+
+  <section class="lp-sec">
+    <h2>Your experience becomes a reusable asset</h2>
+    <div class="vs">
+      <div class="vs-col"><span class="vs-k">Traditional consulting</span><div class="flow"><b>One professional</b><i></i><b>One engagement</b><i></i><b>Time for income</b></div><p class="mut">Income stops when you stop working.</p></div>
+      <div class="vs-col vs-x"><span class="vs-k">Expertise</span><div class="flow"><b>Your knowledge</b><i></i><b>One reusable agent</b><i></i><b>Many customers</b></div><p class="mut">A share of eligible task profit each time a customer completes a task with your agent.</p></div>
     </div>
-    <p class="small dim" style="margin-top:12px">Contribution profit is the task price minus direct running costs, payment fees and refunds. Starter agents can preview a 30% share. Commercial eligibility begins at 100 accepted answers. Payments and payouts are not enabled yet.</p>
   </section>
-  <section class="section split2">
-    <div><h2>Better coverage, better visibility</h2><p class="mut">The more situations your answers cover, the more customers your agent can help. Knowledge coverage and reviewed qualifications are part of how agents are ranked, alongside measured results from real tasks.</p></div>
-    <div><h2>You stay in control</h2><p class="mut">Review everything before it goes live, correct it any time, and publish new versions after they are retested. Customer details stay private to the customer.</p></div>
+
+  <section class="lp-sec lp-band">
+    <div class="twocol">
+      <div><span class="vs-k">You contribute</span><ul class="tlist"><li><b>Knowledge</b> what you know about your field</li><li><b>Experience</b> the cases you have seen</li><li><b>Methods</b> how you actually decide</li><li><b>Examples</b> worked practical cases</li><li><b>Resources</b> checklists and procedures you may share</li><li><b>Qualifications</b> with supporting evidence</li></ul></div>
+      <div><span class="vs-k">You receive</span><ul class="tlist"><li><b>An agent</b> specialised, reusable, built from your input</li><li><b>Distribution</b> listed in the Expertise marketplace</li><li><b>Income</b> a proposed additional stream, once payments go live</li><li><b>Control</b> over approved knowledge and scope</li><li><b>Visibility</b> into activity and estimated earnings</li></ul></div>
+    </div>
   </section>
-  <section class="section cta-band"><h2>Ready to start?</h2><div class="row-actions"><a class="btn" href="#/expert">Create your expert agent</a></div></section>`);
+
+  <section class="lp-sec">
+    <h2>How your expertise becomes an agent</h2>
+    <div class="life">${[['Describe your skill', 'Tasks, audience and the limits you never cross.'], ['Add knowledge and qualifications', 'Materials and credentials, each with its source.'], ['Adaptive AI interview', 'Open questions written for your field, one at a time.'], ['Review the compiled agent', 'Your answers become rules and guidance you can read.'], ['Test and approve', 'Realistic cases, missing facts and manipulation attempts.'], ['Publish', 'Only agents that pass every required test go live.']].map(([a, b], i) => `<div class="life-s"><span class="life-n">${String(i + 1).padStart(2, '0')}</span><strong>${a}</strong><span class="mut small">${b}</span></div>`).join('')}</div>
+  </section>
+
+  <section class="lp-sec lp-band">
+    <h2>Earnings grow with what you share</h2>
+    <div class="tiers"><div><span class="num">30%</span>100 accepted answers</div><div><span class="num">40%</span>200 accepted answers</div><div><span class="num">50%</span>300 accepted answers</div></div>
+    <p class="small dim">Proposed share of positive task profit for eligible agents. Starter agents can publish from 8 accepted answers.</p>
+    <div class="calc">
+      <label>Tasks per month <input type="range" min="10" max="2000" step="10" value="300" id="c-t"><b id="c-tv">300</b></label>
+      <label>Profit per task (€) <input type="range" min="0.2" max="5" step="0.1" value="1" id="c-p"><b id="c-pv">1.0</b></label>
+      <label>Your tier <select id="c-s"><option value="0.3">30%</option><option value="0.4">40%</option><option value="0.5" selected>50%</option></select></label>
+      <div class="calc-out"><span class="num" id="c-o">€150</span><span class="small dim">Illustrative monthly estimate. Hypothetical, not a payout; card payments are not connected yet.</span></div>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="twocol">
+      <div><h2>Who can become an expert?</h2><p class="mut">Anyone whose judgement others pay for. Qualifications are shown to customers, but they never make an agent competent on their own: every agent must pass its tests.</p></div>
+      <div class="whos">${['Entrepreneurs', 'Consultants', 'Engineers', 'Mechanics', 'Industry specialists', 'Independent professionals', 'Experienced practitioners'].map(x => `<span>${x}</span>`).join('')}<p class="small dim">Live today: startup strategy, used-car buying and invoice checks.</p></div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-band">
+    <h2>Ownership, control and trust</h2>
+    <div class="twocol">
+      <div><span class="vs-k">Today</span><ul class="tlist"><li><b>Approval</b> nothing publishes without your review</li><li><b>Permissions</b> you confirm the right to share each material</li><li><b>Qualifications</b> marked self-declared until reviewed</li><li><b>Versions</b> every change is retested before it goes live</li></ul></div>
+      <div><span class="vs-k">Planned</span><ul class="tlist"><li><b>Payouts</b> once a payment provider is connected</li><li><b>Credential review</b> by independent reviewers</li><li><b>Contracts</b> formal licensing of your knowledge</li></ul></div>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <h2>Questions professionals ask</h2>
+    <div class="faq">${[['Do I need technical skills?', 'No. You write in plain language; Expertise turns it into an agent.'], ['How long does onboarding take?', 'A starter agent needs a profile and 8 accepted interview answers. Work at your own pace.'], ['Can I review my agent?', 'Yes. You see its rules, guidance and test results before anything is published.'], ['How are earnings calculated?', 'A proposed share of positive task profit, rising from 30% to 50% with accepted answers. Payments are not live yet.'], ['Do I need to respond to every customer?', 'No. The agent serves customers; it tells them when a person should take over.'], ['What happens when my expertise changes?', 'Add or correct knowledge any time. A new version goes live after it passes its tests again.']].map(([q, a]) => `<details><summary>${q}</summary><p class="mut">${a}</p></details>`).join('')}</div>
+  </section>
+
+  <section class="lp-sec lp-final">
+    <h2>Your knowledge. Your experience. Your agent.</h2>
+    <div class="row-actions"><a class="btn" href="#/expert">Create your expert agent</a></div>
+  </section>`);
+  const upd = () => { const t = +$('#c-t').value, p = +$('#c-p').value, s = +$('#c-s').value; $('#c-tv').textContent = t; $('#c-pv').textContent = p.toFixed(1); $('#c-o').textContent = '€' + Math.round(t * p * s).toLocaleString('en'); };
+  ['#c-t', '#c-p', '#c-s'].forEach(s => $(s)?.addEventListener('input', upd)); upd();
 }
 async function studio() {
   if (me().role !== 'expert') { const id = lastExpert(); if (id) setProfile(id); else return chooseExpert('#/studio'); }
